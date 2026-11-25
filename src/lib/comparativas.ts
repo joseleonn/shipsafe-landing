@@ -213,7 +213,7 @@ export const COMPARATIVAS: Record<string, Comparativa> = {
     termino: "prevención de riesgos",
     paginaPais: { href: "/software-prevencion-de-riesgos-chile", label: "qué pide el DS 44" },
     intro:
-      "Las opciones que más aparecen en Chile para gestionar la prevención de riesgos y la higiene y seguridad son ZYGHT, SHIPSAFE, Buk, Fivosh y SafetyCulture (hoy Mitti), y VelocityEHS entre las suites internacionales. La diferencia está en tres cosas: si lo que se revisa en terreno llega a la matriz de peligros del DS 44, si lo que se detecta tiene responsable y si el costo tiene sentido para tu cantidad de faenas.",
+      "Las opciones que más aparecen en Chile para gestionar la prevención de riesgos laborales y la higiene y seguridad son ZYGHT, SHIPSAFE, Buk, Fivosh y SafetyCulture (hoy Mitti), y VelocityEHS entre las suites internacionales. La diferencia está en tres cosas: si lo que se revisa en terreno llega a la matriz de peligros del DS 44, si lo que se detecta tiene responsable y si el costo tiene sentido para tu cantidad de faenas.",
     softwares: [
       ZYGHT,
       SHIPSAFE("Chile"),
@@ -242,7 +242,7 @@ export const COMPARATIVAS: Record<string, Comparativa> = {
     ],
     faqs: [
       {
-        question: "¿Cuál es el mejor software de prevención de riesgos en Chile?",
+        question: "¿Cuál es el mejor software de prevención de riesgos laborales en Chile?",
         answer:
           "Depende del tamaño y del foco. En gran minería y energía, ZYGHT es de los más usados. Para una empresa mediana con varias faenas que necesita registrar en terreno y seguir lo que se detecta, SHIPSAFE. Si el foco es la salud ocupacional del personal, Fivosh.",
       },

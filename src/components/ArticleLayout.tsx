@@ -40,6 +40,13 @@ interface ArticleLayoutProps {
    * visible en la página.
    */
   faqs?: { question: string; answer: string }[];
+  /**
+   * Artículo con plantilla descargable (25/11/2026). Muestra arriba un paso
+   * siguiente corto para quien la usaría en varias sedes, porque el 77 % de
+   * las visitas no pasa de la primera pantalla y el CTA del final no se ve.
+   * Mide: clics en DemoLink con section "plantilla-<slug>".
+   */
+  plantilla?: boolean;
   /** Otros artículos del blog a enlazar al final, además de los recursos fijos. */
   relatedBlog?: { slug: string; title: string; description: string }[];
 }
@@ -58,6 +65,7 @@ export default function ArticleLayout({
   eyebrow = "Recurso",
   children,
   faqs,
+  plantilla = false,
   relatedBlog = [],
 }: ArticleLayoutProps) {
   const article: ArticleMeta = meta ?? ARTICLES.find((a) => a.slug === slug)!;
@@ -152,6 +160,31 @@ export default function ArticleLayout({
               </span>
             </div>
           </header>
+
+          {plantilla && (
+            <aside
+              style={{
+                border: "1px solid var(--line-2)",
+                borderRadius: "var(--r-sm)",
+                background: "var(--accent-soft)",
+                padding: "14px 16px",
+                margin: "0 0 24px",
+                display: "grid",
+                gap: "10px",
+              }}
+            >
+              <p style={{ margin: 0, fontSize: "15px", color: "var(--text)" }}>
+                <b>¿La usan en varias sedes o frentes?</b> Esta misma planilla se completa desde el
+                celular escaneando el QR del equipo o del sector, y lo que no está bien queda con
+                responsable y fecha, sin pasarlo después a ningún lado.
+              </p>
+              <div>
+                <DemoLink section={`plantilla-${article.slug}`} className="btn btn-secondary">
+                  Ver cómo funciona en 30 minutos
+                </DemoLink>
+              </div>
+            </aside>
+          )}
 
           {html !== undefined ? (
             <article className="prose" dangerouslySetInnerHTML={{ __html: html }} />

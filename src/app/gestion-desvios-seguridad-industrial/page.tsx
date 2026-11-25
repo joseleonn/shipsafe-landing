@@ -49,7 +49,7 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return (
-    <ArticleLayout slug={SLUG} faqs={FAQS}>
+    <ArticleLayout slug={SLUG} faqs={FAQS} plantilla>
       <p>
         Detectar un desvío es la parte fácil. Lo difícil es que termine en una acción
         verificada: que tenga responsable, fecha, que alguien lo resuelva y que otra persona

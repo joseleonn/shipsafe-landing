@@ -47,7 +47,7 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return (
-    <ArticleLayout slug={SLUG} faqs={FAQS}>
+    <ArticleLayout slug={SLUG} faqs={FAQS} plantilla>
       <p>
         El preuso es el control que hace el operador antes de usar un vehículo, una máquina o
         una herramienta: dos o tres minutos para confirmar que está en condiciones. Acá están los

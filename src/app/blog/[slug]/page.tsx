@@ -87,6 +87,7 @@ export default async function ArticuloBlog({ params }: Props) {
       html={htmlDescargas(ajuste?.descargas) + cuerpoConFaqs(a)}
       faqs={a.faqs.map((f) => ({ question: f.pregunta, answer: f.respuesta }))}
       relatedBlog={relatedBlog}
+      plantilla={Boolean(ajuste?.descargas) || a.contenido_html.includes("/recursos/")}
     />
   );
 }

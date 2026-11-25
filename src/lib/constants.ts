@@ -732,12 +732,12 @@ export const ARTICLES = [
   },
   {
     slug: "mejores-software-prevencion-de-riesgos-chile",
-    title: "Mejores software de prevención de riesgos en Chile (2026)",
-    seoTitle: "Mejores software de prevención de riesgos en Chile (2026)",
+    title: "Mejores software de prevención de riesgos laborales en Chile (2026)",
+    seoTitle: "Software de prevención de riesgos laborales en Chile (2026)",
     description:
-      "Comparativa de software de prevención de riesgos e higiene y seguridad en Chile: para quién sirve cada uno, precios públicos y qué mirar con el DS 44.",
+      "Comparativa de software de prevención de riesgos laborales e higiene y seguridad en Chile: para quién sirve cada uno, precios públicos y qué mirar con el DS 44.",
     datePublished: "2026-11-17",
-    dateModified: "2026-11-17",
+    dateModified: "2026-11-25",
     relatedSlugs: ["software-prevencion-de-riesgos-chile", "gestion-desvios-seguridad-industrial"],
   },
   {
