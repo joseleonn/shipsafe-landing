@@ -698,7 +698,17 @@ export const ARTICLES = [
       "Calcula el índice de frecuencia, gravedad, incidencia y accidentabilidad con la fórmula oficial de Argentina (SRT), Colombia (Res. 0312) y Perú (RM 050-2013-TR).",
     datePublished: "2026-11-17",
     dateModified: "2026-11-17",
-    relatedSlugs: ["gestion-desvios-seguridad-industrial", "software-sg-sst", "software-sst-peru"],
+    relatedSlugs: ["arbol-de-causas-investigacion-de-accidentes", "gestion-desvios-seguridad-industrial", "software-sg-sst", "software-sst-peru"],
+  },
+  {
+    slug: "arbol-de-causas-investigacion-de-accidentes",
+    title: "Árbol de causas: cómo investigar un accidente, con generador y plantilla",
+    seoTitle: "Árbol de causas: método, ejemplo y plantilla en Excel",
+    description:
+      "Cómo investigar un accidente con el árbol de causas: lista de hechos, cadena, conjunción y disyunción, ejemplo, generador para dibujar el árbol y plantilla en Excel.",
+    datePublished: "2026-11-26",
+    dateModified: "2026-11-26",
+    relatedSlugs: ["calculadora-indices-accidentabilidad", "gestion-desvios-seguridad-industrial", "plantillas-seguridad-e-higiene-excel"],
   },
   {
     slug: "plantillas-seguridad-e-higiene-excel",

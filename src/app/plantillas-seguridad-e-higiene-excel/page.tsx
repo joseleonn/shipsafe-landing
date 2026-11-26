@@ -124,6 +124,12 @@ const GRUPOS: { titulo: string; items: Plantilla[] }[] = [
     titulo: "Seguimiento y cumplimiento",
     items: [
       {
+        nombre: "Árbol de causas",
+        para: "Lista de hechos, antecedentes de cada uno y medidas para investigar un accidente o incidente, con un ejemplo completo.",
+        articulo: { href: "/arbol-de-causas-investigacion-de-accidentes", label: "Método y generador del árbol" },
+        archivos: [{ label: "Excel", href: "/recursos/arbol-de-causas-shipsafe.xlsx" }],
+      },
+      {
         nombre: "Registro de desvíos",
         para: "Cada desvío con responsable, fecha límite, estado y verificación del cierre, con indicadores calculados.",
         articulo: { href: "/gestion-desvios-seguridad-industrial", label: "Gestión de desvíos" },

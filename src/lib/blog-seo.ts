@@ -141,7 +141,7 @@ export const AJUSTES_SEO: Record<string, AjusteSeo> = {
     pais: "LATAM",
     tituloSeo: "Matriz de riesgos (IPERC): guía y plantilla en Excel",
     imagen: { url: "/blog/matriz-de-riesgos/mapa.webp", width: 1200, height: 731 },
-    recursos: ["app-inspecciones-seguridad-qr", "gestion-desvios-seguridad-industrial"],
+    recursos: ["app-inspecciones-seguridad-qr", "gestion-desvios-seguridad-industrial", "arbol-de-causas-investigacion-de-accidentes"],
     blog: ["estandares-minimos-sg-sst-resolucion-0312", "checklist-vehicular-preuso", "ats-analisis-de-trabajo-seguro-peru", "ats-analisis-de-trabajo-seguro-argentina", "ats-analisis-de-trabajo-seguro-colombia", "ast-analisis-de-seguridad-en-el-trabajo-mexico", "ast-analisis-seguro-de-trabajo-chile", "permiso-de-trabajo-formato-tipos-y-normativa"],
   },
   "ats-analisis-de-trabajo-seguro-argentina": {
@@ -153,13 +153,13 @@ export const AJUSTES_SEO: Record<string, AjusteSeo> = {
   "ats-analisis-de-trabajo-seguro-peru": {
     pais: "PE",
     tituloSeo: "ATS en Perú: qué piden el DS 024-2016-EM y el 011-2019-TR",
-    recursos: ["app-inspecciones-seguridad-qr", "gestion-desvios-seguridad-industrial"],
+    recursos: ["app-inspecciones-seguridad-qr", "gestion-desvios-seguridad-industrial", "arbol-de-causas-investigacion-de-accidentes"],
     blog: ["matriz-de-riesgos-iperc-plantilla-excel"],
   },
   "ats-analisis-de-trabajo-seguro-colombia": {
     pais: "CO",
     tituloSeo: "ATS en Colombia: Resolución 4272 de 2021 y plantilla",
-    recursos: ["software-sg-sst", "app-inspecciones-seguridad-qr"],
+    recursos: ["software-sg-sst", "app-inspecciones-seguridad-qr", "arbol-de-causas-investigacion-de-accidentes"],
     blog: ["estandares-minimos-sg-sst-resolucion-0312", "matriz-de-riesgos-iperc-plantilla-excel"],
   },
   "ast-analisis-de-seguridad-en-el-trabajo-mexico": {
