@@ -701,6 +701,16 @@ export const ARTICLES = [
     relatedSlugs: ["gestion-desvios-seguridad-industrial", "software-sg-sst", "software-sst-peru"],
   },
   {
+    slug: "plantillas-seguridad-e-higiene-excel",
+    title: "Plantillas de seguridad e higiene y SST en Excel para descargar",
+    seoTitle: "Plantillas de seguridad e higiene y SST en Excel",
+    description:
+      "Matriz de riesgos IPERC, ATS, permiso de trabajo, matriz de EPP, constancia de entrega de EPP, plan de emergencia, LOTO y checklists en Excel, con la norma de cada país.",
+    datePublished: "2026-11-26",
+    dateModified: "2026-11-26",
+    relatedSlugs: ["checklist-preuso", "calculadora-indices-accidentabilidad", "app-inspecciones-seguridad-qr"],
+  },
+  {
     slug: "checklist-preuso",
     title: "Checklist de preuso: vehículos, montacargas y herramientas",
     seoTitle: "Checklist de preuso: vehículos, montacargas y herramientas",

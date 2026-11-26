@@ -486,6 +486,7 @@ export const FOOTER = {
   ],
   recursos: [
     { label: "Blog", href: "/blog" },
+    { label: "Plantillas en Excel", href: "/plantillas-seguridad-e-higiene-excel" },
     { label: "Software vs. Excel", href: "/software-seguridad-higiene-vs-excel" },
     { label: "Guía Ley 19.587", href: "/ley-19587-guia-completa" },
     { label: "Inspecciones con QR", href: "/app-inspecciones-seguridad-qr" },

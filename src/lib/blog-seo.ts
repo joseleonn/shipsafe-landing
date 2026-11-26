@@ -80,7 +80,7 @@ export const AJUSTES_SEO: Record<string, AjusteSeo> = {
     descripcionSeo:
       "Formulario de constancia de entrega de ropa de trabajo y EPP de la Res. SRT 299/11 para descargar en Excel y PDF, qué datos lleva y cómo llevarla en digital.",
     recursos: ["app-inspecciones-seguridad-qr", "software-seguridad-higiene-vs-excel"],
-    blog: ["checklist-control-extintores"],
+    blog: ["checklist-control-extintores", "ats-analisis-de-trabajo-seguro-argentina", "plan-de-emergencia-plantilla-excel"],
     descargas: {
       texto:
         "Formulario de constancia de entrega de ropa de trabajo y elementos de protección personal, con los 18 campos del instructivo de la Res. SRT 299/11:",
@@ -100,31 +100,31 @@ export const AJUSTES_SEO: Record<string, AjusteSeo> = {
     pais: "AR",
     tituloSeo: "Checklist de control de extintores: qué revisar y normativa",
     recursos: ["app-inspecciones-seguridad-qr", "gestion-desvios-seguridad-industrial"],
-    blog: ["revision-mensual-extintores-nom-002-stps", "checklist-vehicular-preuso"],
+    blog: ["revision-mensual-extintores-nom-002-stps", "checklist-vehicular-preuso", "inspeccion-de-botiquin-checklist", "plan-de-emergencia-plantilla-excel"],
   },
   "revision-mensual-extintores-nom-002-stps": {
     pais: "MX",
     tituloSeo: "Revisión mensual de extintores: NOM-002-STPS-2010",
     recursos: ["app-inspecciones-seguridad-qr", "gestion-desvios-seguridad-industrial"],
-    blog: ["checklist-control-extintores"],
+    blog: ["checklist-control-extintores", "ast-analisis-de-seguridad-en-el-trabajo-mexico", "plan-de-emergencia-plantilla-excel"],
   },
   "checklist-vehicular-preuso": {
     pais: "LATAM",
     tituloSeo: "Checklist vehicular de preuso: qué revisar y cómo registrarlo",
     recursos: ["checklist-preuso", "app-inspecciones-seguridad-qr", "gestion-desvios-seguridad-industrial"],
-    blog: ["checklist-control-extintores"],
+    blog: ["checklist-control-extintores", "permiso-de-trabajo-formato-tipos-y-normativa"],
   },
   "safetyculture-mitti-alternativas": {
     pais: "LATAM",
     tituloSeo: "SafetyCulture ahora es Mitti: qué cambió y alternativas",
     recursos: ["mejores-software-seguridad-higiene-argentina", "software-sg-sst"],
-    blog: ["como-justificar-compra-software-seguridad-higiene"],
+    blog: ["como-justificar-compra-software-seguridad-higiene", "matriz-de-riesgos-iperc-plantilla-excel", "permiso-de-trabajo-formato-tipos-y-normativa", "plan-de-emergencia-plantilla-excel"],
   },
   "estandares-minimos-sg-sst-resolucion-0312": {
     pais: "CO",
     tituloSeo: "Estándares mínimos SG-SST (Res. 0312): tabla y Excel",
     recursos: ["calculadora-indices-accidentabilidad", "software-sg-sst", "mejores-software-sg-sst-colombia"],
-    blog: ["checklist-vehicular-preuso"],
+    blog: ["checklist-vehicular-preuso", "ats-analisis-de-trabajo-seguro-colombia"],
     descargas: {
       texto:
         "Planilla en Excel para revisar los 7 o los 21 estándares de los artículos 3 y 9, con estado, evidencia y responsable de cada uno:",
@@ -135,14 +135,14 @@ export const AJUSTES_SEO: Record<string, AjusteSeo> = {
     pais: "MX",
     tituloSeo: "NOM-035-STPS-2018: qué pide según el número de trabajadores",
     recursos: ["gestion-desvios-seguridad-industrial"],
-    blog: ["revision-mensual-extintores-nom-002-stps"],
+    blog: ["revision-mensual-extintores-nom-002-stps", "ast-analisis-de-seguridad-en-el-trabajo-mexico"],
   },
   "matriz-de-riesgos-iperc-plantilla-excel": {
     pais: "LATAM",
     tituloSeo: "Matriz de riesgos (IPERC): guía y plantilla en Excel",
     imagen: { url: "/blog/matriz-de-riesgos/mapa.webp", width: 1200, height: 731 },
     recursos: ["app-inspecciones-seguridad-qr", "gestion-desvios-seguridad-industrial"],
-    blog: ["estandares-minimos-sg-sst-resolucion-0312", "checklist-vehicular-preuso"],
+    blog: ["estandares-minimos-sg-sst-resolucion-0312", "checklist-vehicular-preuso", "ats-analisis-de-trabajo-seguro-peru", "ats-analisis-de-trabajo-seguro-argentina", "ats-analisis-de-trabajo-seguro-colombia", "ast-analisis-de-seguridad-en-el-trabajo-mexico", "ast-analisis-seguro-de-trabajo-chile", "permiso-de-trabajo-formato-tipos-y-normativa"],
   },
   "ats-analisis-de-trabajo-seguro-argentina": {
     pais: "AR",
@@ -190,7 +190,7 @@ export const AJUSTES_SEO: Record<string, AjusteSeo> = {
     pais: "LATAM",
     tituloSeo: "Matriz de EPP por puesto: cómo armarla y plantilla Excel",
     recursos: ["app-inspecciones-seguridad-qr", "software-seguridad-higiene-vs-excel"],
-    blog: ["constancia-entrega-epp-res-srt-299-11", "matriz-de-riesgos-iperc-plantilla-excel"],
+    blog: ["constancia-entrega-epp-res-srt-299-11", "matriz-de-riesgos-iperc-plantilla-excel", "permiso-de-trabajo-formato-tipos-y-normativa", "inspeccion-de-botiquin-checklist"],
   },
   "espacio-confinado-permiso-de-ingreso": {
     pais: "LATAM",
