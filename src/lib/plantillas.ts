@@ -35,6 +35,8 @@ const NOMBRES: Record<string, string> = {
   "permiso-espacio-confinado": "Permiso de espacio confinado",
   "plan-de-emergencia": "Plan de emergencia",
   "registro-de-desvios": "Registro de desvíos",
+  "reporte-de-incidentes": "Reporte de incidentes y accidentes",
+  "indicadores-sst": "Indicadores de SST",
 };
 
 export interface Plantilla {

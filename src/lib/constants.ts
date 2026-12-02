@@ -699,7 +699,7 @@ export const ARTICLES = [
       "Calcula el índice de frecuencia, gravedad, incidencia y accidentabilidad con la fórmula oficial de Argentina (SRT), Colombia (Res. 0312) y Perú (RM 050-2013-TR).",
     datePublished: "2026-11-17",
     dateModified: "2026-11-17",
-    relatedSlugs: ["arbol-de-causas-investigacion-de-accidentes", "gestion-desvios-seguridad-industrial", "software-sg-sst", "software-sst-peru"],
+    relatedSlugs: ["indicadores-de-sst-excel", "arbol-de-causas-investigacion-de-accidentes", "gestion-desvios-seguridad-industrial", "software-sg-sst", "software-sst-peru"],
   },
   {
     slug: "arbol-de-causas-investigacion-de-accidentes",
@@ -709,7 +709,27 @@ export const ARTICLES = [
       "Cómo investigar un accidente con el árbol de causas: lista de hechos, cadena, conjunción y disyunción, ejemplo, generador para dibujar el árbol y plantilla en Excel.",
     datePublished: "2026-11-26",
     dateModified: "2026-11-26",
-    relatedSlugs: ["calculadora-indices-accidentabilidad", "gestion-desvios-seguridad-industrial", "plantillas-seguridad-e-higiene-excel"],
+    relatedSlugs: ["reporte-de-incidentes-y-accidentes", "calculadora-indices-accidentabilidad", "gestion-desvios-seguridad-industrial", "plantillas-seguridad-e-higiene-excel"],
+  },
+  {
+    slug: "reporte-de-incidentes-y-accidentes",
+    title: "Reporte de incidentes y accidentes de trabajo: formato y qué pide cada país",
+    seoTitle: "Reporte de incidentes y accidentes de trabajo: formato en Excel",
+    description:
+      "Formato de reporte de incidentes y accidentes en Excel, qué datos lleva, plazos de notificación en México, Colombia, Perú, Chile y Argentina, y cómo seguir las medidas hasta el cierre.",
+    datePublished: "2026-12-02",
+    dateModified: "2026-12-02",
+    relatedSlugs: ["arbol-de-causas-investigacion-de-accidentes", "indicadores-de-sst-excel", "gestion-desvios-seguridad-industrial"],
+  },
+  {
+    slug: "indicadores-de-sst-excel",
+    title: "Indicadores de SST: plantilla en Excel con las fórmulas de cada país",
+    seoTitle: "Indicadores de SST en Excel: frecuencia, gravedad y gestión",
+    description:
+      "Plantilla de indicadores de seguridad y salud en el trabajo con las fórmulas oficiales de Argentina, Colombia y Perú, más indicadores de gestión: inspecciones, desvíos y capacitaciones.",
+    datePublished: "2026-12-02",
+    dateModified: "2026-12-02",
+    relatedSlugs: ["calculadora-indices-accidentabilidad", "reporte-de-incidentes-y-accidentes", "gestion-desvios-seguridad-industrial"],
   },
   {
     slug: "plantillas-seguridad-e-higiene-excel",

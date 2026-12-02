@@ -154,6 +154,12 @@ export default function Page() {
         Trabajo de España, «Investigación de accidentes: árbol de causas».
       </p>
 
+      <p>
+        Antes de investigar, el hecho se registra: el{" "}
+        <Link href="/reporte-de-incidentes-y-accidentes">formato de reporte de incidentes y accidentes</Link>{" "}
+        tiene los datos que conviene tomar en el momento y los plazos de notificación de cada país.
+      </p>
+
       <h2>Dónde se traba en la práctica</h2>
       <p>
         El árbol se arma, se archiva con el informe y las medidas quedan en una lista que nadie

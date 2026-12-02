@@ -130,6 +130,18 @@ const GRUPOS: { titulo: string; items: Plantilla[] }[] = [
         archivos: [{ label: "Excel", href: "/recursos/arbol-de-causas-shipsafe.xlsx" }],
       },
       {
+        nombre: "Reporte de incidentes y accidentes",
+        para: "El reporte del hecho, un registro para seguirlos hasta el cierre y los plazos de notificación de cada país.",
+        articulo: { href: "/reporte-de-incidentes-y-accidentes", label: "Formato y plazos por país" },
+        archivos: [{ label: "Excel", href: "/recursos/reporte-de-incidentes-shipsafe.xlsx" }],
+      },
+      {
+        nombre: "Indicadores de SST",
+        para: "Indicadores del mes con la fórmula oficial de Argentina, Colombia y Perú, más inspecciones, desvíos y capacitaciones.",
+        articulo: { href: "/indicadores-de-sst-excel", label: "Qué indicadores y cómo leerlos" },
+        archivos: [{ label: "Excel", href: "/recursos/indicadores-sst-shipsafe.xlsx" }],
+      },
+      {
         nombre: "Registro de desvíos",
         para: "Cada desvío con responsable, fecha límite, estado y verificación del cierre, con indicadores calculados.",
         articulo: { href: "/gestion-desvios-seguridad-industrial", label: "Gestión de desvíos" },
