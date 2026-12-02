@@ -4,6 +4,30 @@ import { SITE } from "@/lib/constants";
 import { cuerpoConFaqs, listarPublicados, obtenerPublicado } from "@/lib/blog";
 import ArticleLayout from "@/components/ArticleLayout";
 import { AJUSTES_SEO, PAGINA_PAIS, type AjusteSeo } from "@/lib/blog-seo";
+import { VIDEOS, VIDEO_POR_SLUG, type VideoProceso as Video } from "@/lib/videos";
+import VideoProceso from "@/components/VideoProceso";
+
+/** Video del proceso con su VideoObject (02/12/2026). */
+function bloqueVideo(v: Video | undefined) {
+  if (!v) return null;
+  const schema = {
+    "@context": "https://schema.org",
+    "@type": "VideoObject",
+    name: v.titulo,
+    description: v.descripcion,
+    thumbnailUrl: [`${SITE.url}${v.poster}`, `https://i.ytimg.com/vi/${v.youtubeId}/hqdefault.jpg`],
+    uploadDate: v.subido,
+    duration: v.duracion,
+    embedUrl: `https://www.youtube.com/embed/${v.youtubeId}`,
+    contentUrl: `https://www.youtube.com/watch?v=${v.youtubeId}`,
+  };
+  return (
+    <>
+      <script type="application/ld+json" dangerouslySetInnerHTML={{ __html: JSON.stringify(schema) }} />
+      <VideoProceso video={v} />
+    </>
+  );
+}
 
 // Se regenera sola cada hora, y al instante cuando se publica desde /interno/blog.
 export const revalidate = 3600; // literal obligatorio en Next; igual a REVALIDAR_BLOG de lib/blog
@@ -87,6 +111,7 @@ export default async function ArticuloBlog({ params }: Props) {
       html={htmlDescargas(ajuste?.descargas) + cuerpoConFaqs(a)}
       faqs={a.faqs.map((f) => ({ question: f.pregunta, answer: f.respuesta }))}
       relatedBlog={relatedBlog}
+      antes={bloqueVideo(VIDEO_POR_SLUG[a.slug] ? VIDEOS[VIDEO_POR_SLUG[a.slug]!] : undefined)}
       plantilla={Boolean(ajuste?.descargas) || a.contenido_html.includes("/recursos/")}
     />
   );

@@ -47,6 +47,8 @@ interface ArticleLayoutProps {
    * Mide: clics en DemoLink con section "plantilla-<slug>".
    */
   plantilla?: boolean;
+  /** Bloque que va arriba del cuerpo (por ejemplo, el video del proceso). */
+  antes?: React.ReactNode;
   /** Otros artículos del blog a enlazar al final, además de los recursos fijos. */
   relatedBlog?: { slug: string; title: string; description: string }[];
 }
@@ -66,6 +68,7 @@ export default function ArticleLayout({
   children,
   faqs,
   plantilla = false,
+  antes,
   relatedBlog = [],
 }: ArticleLayoutProps) {
   const article: ArticleMeta = meta ?? ARTICLES.find((a) => a.slug === slug)!;
@@ -185,6 +188,8 @@ export default function ArticleLayout({
               </div>
             </aside>
           )}
+
+          {antes}
 
           {html !== undefined ? (
             <article className="prose" dangerouslySetInnerHTML={{ __html: html }} />
