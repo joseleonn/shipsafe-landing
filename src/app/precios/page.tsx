@@ -9,14 +9,14 @@ import Faq from "@/components/home/Faq";
 import CloseSection from "@/components/home/CloseSection";
 
 export const metadata: Metadata = {
-  title: `Precios | ${SITE.name}: planes para PyMEs industriales y consultores`,
+  title: `Precios | ${SITE.name}: planes para empresas con operación distribuida`,
   description:
-    "Planes de SHIPSAFE para empresas, consultores y técnicos de seguridad e higiene en Argentina. Precios orientativos, sin permanencia mínima y con prueba guiada de 7 días.",
+    "Planes de SHIPSAFE para empresas con operación en varias sedes, frentes o plantas, y para grupos con requisitos corporativos. Suscripción mensual, sin permanencia mínima.",
   alternates: { canonical: "/precios" },
   openGraph: {
     title: `Precios | ${SITE.name}`,
     description:
-      "Planes de SHIPSAFE para empresas, consultores y técnicos de seguridad e higiene en Argentina.",
+      "Planes de SHIPSAFE para empresas con operación en varias sedes, frentes o plantas.",
     url: `${SITE.url}/precios`,
     type: "website",
     locale: "es_AR",
@@ -66,7 +66,7 @@ export default function Page() {
           id="planes"
           label="Los planes"
           title={<>Tres líneas, <em>un valor de partida para cada una.</em></>}
-          lede="Profesional para técnicos y consultores con sus propios clientes; Empresa para la operación de una PyME industrial; Enterprise para holdings y requisitos corporativos. Precios orientativos en ARS."
+          lede="Empresa para la operación de una PyME industrial con varias sedes o frentes; Enterprise para grupos con varias plantas y requisitos corporativos; Profesional para técnicos y consultores con sus propios clientes. Precios orientativos en ARS."
         />
 
         <Faq items={faqItems} num={null} title={<>Preguntas frecuentes <em>sobre precios.</em></>} />
