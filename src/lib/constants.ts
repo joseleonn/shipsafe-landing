@@ -623,12 +623,13 @@ export const ARTICLES = [
   },
   {
     slug: "software-seguridad-higiene-construccion",
-    title: "Software de Seguridad e Higiene para la Construcción",
+    title: "Software de seguridad para construcción y contratistas",
+    seoTitle: "Software de seguridad para construcción: obras y contratistas",
     description:
-      "Seguridad e higiene en obra: legajo técnico, trabajo en altura, AST y cómo digitalizar inspecciones y capacitaciones en construcción según la Res. SRT 51/97 y 35/98.",
+      "Qué pide la normativa de construcción en Argentina, México, Perú, Colombia y Chile, y cómo se llevan ATS, permisos de alto riesgo, inspecciones y desvíos en varias obras desde el celular.",
     datePublished: "2026-06-10",
-    dateModified: "2026-06-10",
-    relatedSlugs: ["app-inspecciones-seguridad-qr", "que-es-srt-argentina"],
+    dateModified: "2026-12-02",
+    relatedSlugs: ["app-inspecciones-seguridad-qr", "gestion-desvios-seguridad-industrial", "plantillas-seguridad-e-higiene-excel"],
   },
   {
     slug: "software-seguridad-industrial-mexico",

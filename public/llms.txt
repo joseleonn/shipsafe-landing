@@ -50,7 +50,7 @@ Producto de Ship Software Team (https://shipsoftware.team). Sitio en español ri
 - [App de inspecciones con QR](https://shipsafe.lat/app-inspecciones-seguridad-qr): cómo funciona el registro desde el celular, sin instalación, y cómo pasar del papel al QR paso a paso
 - [Seguridad e higiene en la industria alimenticia](https://shipsafe.lat/software-seguridad-higiene-industria-alimenticia): riesgos específicos, normativa y BPM
 - [Seguridad e higiene en la industria metalúrgica](https://shipsafe.lat/software-seguridad-higiene-metalurgica): EPP, mediciones de ruido y trabajos en caliente
-- [Seguridad e higiene en la construcción](https://shipsafe.lat/software-seguridad-higiene-construccion): legajo técnico, trabajo en altura y AST según Res. SRT 51/97 y 35/98
+- [Software de seguridad para construcción y contratistas](https://shipsafe.lat/software-seguridad-higiene-construccion): qué pide la normativa de construcción en Argentina (Res. SRT 51/97 y 35/98), México (NOM-031-STPS-2011), Perú (DS 011-2019-TR), Colombia (Res. 4272 de 2021) y Chile (DS 76), y cómo se llevan ATS, permisos e inspecciones en varias obras
 
 ## Preguntas frecuentes
 
