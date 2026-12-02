@@ -188,7 +188,11 @@ export async function leerHubSpot(desde: number, hasta: number): Promise<DatosHu
       ]
     );
 
-    const leads: Lead[] = contactos.map((c) => ({
+    // Las descargas de plantillas del sitio (ss_lead_magnet "plantilla-*",
+    // 02/12/2026) son orgánicas: no son leads del embudo de Meta.
+    const leads: Lead[] = contactos
+      .filter((c) => !(c.properties.ss_lead_magnet ?? "").trim().startsWith("plantilla-"))
+      .map((c) => ({
       creado: aMillis(c.properties.createdate),
       califica: c.properties.ss_calificacion === "califica",
       utmContent: c.properties.ss_utm_content?.trim() || null,

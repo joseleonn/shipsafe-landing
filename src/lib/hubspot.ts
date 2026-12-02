@@ -15,7 +15,9 @@
  *   ss_rol                  Dropdown  syh / gerencia_planta / direccion / rrhh / otro
  *   ss_gestion_actual       Dropdown  excel / papel / otra_plataforma / nada
  *   ss_calificacion         Dropdown  califica / no_califica
- *   ss_lead_magnet          Texto     slug del recurso descargado
+ *   ss_lead_magnet          Texto     slug del recurso descargado; las plantillas
+ *                                     del sitio entran como "plantilla-<nombre>"
+ *   ss_email_corporativo    Casilla   true si el mail no es Gmail, Hotmail, etc. (02/12/2026)
  *   ss_como_nos_conocio     Dropdown  tiktok / instagram / linkedin / google /
  *                                     recomendacion / otro
  *   ss_utm_source           Texto
@@ -43,6 +45,10 @@ export interface LeadProperties {
   ss_gestion_actual?: string;
   ss_calificacion?: "califica" | "no_califica";
   ss_lead_magnet?: string;
+  /** "true" o "false": mail de dominio propio. Lo calcula /api/lead. */
+  ss_email_corporativo?: string;
+  /** Propiedad estándar de HubSpot (Country/Region). */
+  country?: string;
   /** Canal que declaró la persona. Valores en src/lib/como-nos-conocio.ts */
   ss_como_nos_conocio?: string;
   ss_utm_source?: string;

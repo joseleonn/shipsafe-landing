@@ -14,8 +14,9 @@
  */
 import { NextResponse } from "next/server";
 import { sendMetaEvent, buildFbc, clientIpFrom } from "@/lib/meta-capi";
-import { upsertContact, type LeadProperties } from "@/lib/hubspot";
+import { upsertContact, findContactByEmail, type LeadProperties } from "@/lib/hubspot";
 import { calificar } from "@/lib/calificacion";
+import { esMailPersonal, PAIS_ISO } from "@/lib/plantillas";
 
 export const runtime = "nodejs";
 export const dynamic = "force-dynamic";
@@ -30,6 +31,10 @@ interface LeadPayload {
   rubro?: string;
   rol?: string;
   gestion?: string;
+  /** País elegido en el formulario (plantillas). Va a la propiedad estándar `country`. */
+  pais?: string;
+  /** "plantilla" cuando viene del formulario de plantillas (02/12/2026). */
+  tipo?: string;
   /** Slug del recurso descargado */
   leadMagnet?: string;
   /** Mismo event_id que usó el pixel del navegador, para deduplicar */
@@ -43,12 +48,6 @@ interface LeadPayload {
 
 const EMAIL_RE = /^[^\s@]+@[^\s@]+\.[^\s@]{2,}$/;
 
-/** Dominios de mail gratuito. No descalifican (mucha PyME industrial usa
- *  Gmail), pero se marcan para poder medir si convierten distinto. */
-const DOMINIOS_GENERICOS = new Set([
-  "gmail.com", "hotmail.com", "outlook.com", "yahoo.com", "yahoo.com.ar",
-  "live.com", "icloud.com", "hotmail.com.ar",
-]);
 
 export async function POST(request: Request) {
   let payload: LeadPayload;
@@ -63,6 +62,13 @@ export async function POST(request: Request) {
     return NextResponse.json({ ok: false, error: "email_invalido" }, { status: 400 });
   }
 
+  // Plantillas (02/12/2026): el formulario no pregunta empleados, rubro ni rol,
+  // así que no se califica. Sin calificación no entran a la cola de setting por
+  // WhatsApp (tampoco dejan teléfono) y no se le manda el evento a Meta: son
+  // leads orgánicos y no tienen que entrenar la optimización de los anuncios.
+  const esPlantilla =
+    payload.tipo === "plantilla" || (payload.leadMagnet ?? "").startsWith("plantilla-");
+
   const resultado = calificar({
     empleados: payload.empleados,
     rubro: payload.rubro,
@@ -72,7 +78,8 @@ export async function POST(request: Request) {
 
   const attr = payload.attribution ?? {};
   const eventId = payload.eventId ?? `lead-${Date.now()}`;
-  const dominio = email.split("@")[1] ?? "";
+  /** Mail de dominio propio (no Gmail, Hotmail, etc.). No descalifica: se mide. */
+  const emailCorporativo = !esMailPersonal(email);
 
   const hubspotProps: LeadProperties = {
     email,
@@ -84,8 +91,10 @@ export async function POST(request: Request) {
     ss_rubro: payload.rubro,
     ss_rol: payload.rol,
     ss_gestion_actual: payload.gestion,
-    ss_calificacion: resultado.califica ? "califica" : "no_califica",
+    ss_calificacion: esPlantilla ? undefined : resultado.califica ? "califica" : "no_califica",
     ss_lead_magnet: payload.leadMagnet,
+    ss_email_corporativo: emailCorporativo ? "true" : "false",
+    country: payload.pais,
     ss_utm_source: attr.utm_source,
     ss_utm_medium: attr.utm_medium,
     ss_utm_campaign: attr.utm_campaign,
@@ -94,8 +103,23 @@ export async function POST(request: Request) {
     ss_fbclid: attr.fbclid,
   };
 
+  // Plantillas: si el contacto ya existe (un lead de Meta, un prospecto, un
+  // cliente), no se le pisa el origen. Solo se anota qué plantilla bajó y se
+  // completan los datos que le falten. El origen que vale es el primero.
+  if (esPlantilla) {
+    const conservar = ["firstname", "lastname", "company", "country", "ss_utm_source", "ss_utm_medium", "ss_utm_campaign", "ss_utm_content", "ss_utm_term", "ss_fbclid"] as const;
+    const existente = await findContactByEmail(email, [...conservar]);
+    if (existente.ok && existente.properties) {
+      for (const k of conservar) {
+        if (existente.properties[k]) delete hubspotProps[k];
+      }
+    }
+  }
+
   const [meta, hubspot] = await Promise.allSettled([
-    sendMetaEvent({
+    esPlantilla
+      ? Promise.resolve(null)
+      : sendMetaEvent({
       eventName: "Lead",
       eventId,
       eventSourceUrl: payload.sourceUrl,
@@ -104,7 +128,7 @@ export async function POST(request: Request) {
         phone: payload.telefono,
         firstName: payload.nombre,
         lastName: payload.apellido,
-        country: "ar",
+        country: (payload.pais && PAIS_ISO[payload.pais]) || "ar",
         fbc: payload.fbc ?? buildFbc(attr.fbclid),
         fbp: payload.fbp,
         clientIp: clientIpFrom(request.headers),
@@ -119,7 +143,7 @@ export async function POST(request: Request) {
         empleados: payload.empleados,
         rubro: payload.rubro,
         rol: payload.rol,
-        email_corporativo: DOMINIOS_GENERICOS.has(dominio) ? 0 : 1,
+        email_corporativo: emailCorporativo ? 1 : 0,
       },
     }),
     upsertContact(hubspotProps),
@@ -130,7 +154,7 @@ export async function POST(request: Request) {
 
   return NextResponse.json({
     ok: true,
-    califica: resultado.califica,
+    califica: esPlantilla ? false : resultado.califica,
     motivos: resultado.motivos,
     eventId,
   });

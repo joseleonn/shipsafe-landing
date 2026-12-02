@@ -158,7 +158,7 @@ const FAQS = [
   {
     question: "¿Las plantillas tienen costo?",
     answer:
-      "No. Se descargan en Excel sin registrarse y se pueden modificar para adaptarlas a cada empresa.",
+      "No. Se descargan en Excel dejando el nombre, el mail de la empresa, la empresa y el país, y se pueden modificar para adaptarlas a cada empresa.",
   },
   {
     question: "¿Sirven para cualquier país?",
