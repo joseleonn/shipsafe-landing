@@ -79,7 +79,7 @@ export const AJUSTES_SEO: Record<string, AjusteSeo> = {
     tituloSeo: "Constancia de entrega de EPP: formulario Res. SRT 299/11",
     descripcionSeo:
       "Formulario de constancia de entrega de ropa de trabajo y EPP de la Res. SRT 299/11 para descargar en Excel y PDF, qué datos lleva y cómo llevarla en digital.",
-    recursos: ["app-inspecciones-seguridad-qr", "software-seguridad-higiene-vs-excel"],
+    recursos: ["registro-entrega-epp", "app-inspecciones-seguridad-qr", "software-seguridad-higiene-vs-excel"],
     blog: ["checklist-control-extintores", "ats-analisis-de-trabajo-seguro-argentina", "plan-de-emergencia-plantilla-excel"],
     descargas: {
       texto:
@@ -99,13 +99,13 @@ export const AJUSTES_SEO: Record<string, AjusteSeo> = {
   "checklist-control-extintores": {
     pais: "AR",
     tituloSeo: "Checklist de control de extintores: qué revisar y normativa",
-    recursos: ["app-inspecciones-seguridad-qr", "gestion-desvios-seguridad-industrial"],
+    recursos: ["formato-inspeccion-de-extintores", "app-inspecciones-seguridad-qr", "gestion-desvios-seguridad-industrial"],
     blog: ["revision-mensual-extintores-nom-002-stps", "checklist-vehicular-preuso", "inspeccion-de-botiquin-checklist", "plan-de-emergencia-plantilla-excel"],
   },
   "revision-mensual-extintores-nom-002-stps": {
     pais: "MX",
     tituloSeo: "Revisión mensual de extintores: NOM-002-STPS-2010",
-    recursos: ["app-inspecciones-seguridad-qr", "gestion-desvios-seguridad-industrial"],
+    recursos: ["formato-inspeccion-de-extintores", "app-inspecciones-seguridad-qr", "gestion-desvios-seguridad-industrial"],
     blog: ["checklist-control-extintores", "ast-analisis-de-seguridad-en-el-trabajo-mexico", "plan-de-emergencia-plantilla-excel"],
   },
   "checklist-vehicular-preuso": {
@@ -177,19 +177,19 @@ export const AJUSTES_SEO: Record<string, AjusteSeo> = {
   "permiso-de-trabajo-formato-tipos-y-normativa": {
     pais: "LATAM",
     tituloSeo: "Permiso de trabajo: formato, tipos y normativa por país",
-    recursos: ["app-inspecciones-seguridad-qr", "gestion-desvios-seguridad-industrial"],
+    recursos: ["permiso-de-trabajo-en-caliente", "app-inspecciones-seguridad-qr", "gestion-desvios-seguridad-industrial"],
     blog: ["ats-analisis-de-trabajo-seguro-argentina", "ats-analisis-de-trabajo-seguro-colombia"],
   },
   "checklist-montacargas-autoelevador-preuso": {
     pais: "LATAM",
-    tituloSeo: "Checklist de montacargas (autoelevador): preuso y plantilla",
+    tituloSeo: "Checklist de montacargas, autoelevador o grúa horquilla: preuso",
     recursos: ["checklist-preuso", "app-inspecciones-seguridad-qr", "gestion-desvios-seguridad-industrial"],
     blog: ["checklist-vehicular-preuso", "checklist-control-extintores"],
   },
   "matriz-de-epp-plantilla-excel": {
     pais: "LATAM",
     tituloSeo: "Matriz de EPP por puesto: cómo armarla y plantilla Excel",
-    recursos: ["app-inspecciones-seguridad-qr", "software-seguridad-higiene-vs-excel"],
+    recursos: ["registro-entrega-epp", "app-inspecciones-seguridad-qr", "software-seguridad-higiene-vs-excel"],
     blog: ["constancia-entrega-epp-res-srt-299-11", "matriz-de-riesgos-iperc-plantilla-excel", "permiso-de-trabajo-formato-tipos-y-normativa", "inspeccion-de-botiquin-checklist"],
   },
   "espacio-confinado-permiso-de-ingreso": {

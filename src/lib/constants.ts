@@ -732,6 +732,46 @@ export const ARTICLES = [
     relatedSlugs: ["calculadora-indices-accidentabilidad", "reporte-de-incidentes-y-accidentes", "gestion-desvios-seguridad-industrial"],
   },
   {
+    slug: "registro-entrega-epp",
+    title: "Registro de entrega de EPP: formato en Excel y qué pide cada país",
+    seoTitle: "Registro de entrega de EPP: formato en Excel por país",
+    description:
+      "Formato para registrar cada entrega de EPP con la firma del trabajador y la fecha de reposición, con lo que piden México, Perú, Colombia, Chile y Argentina.",
+    datePublished: "2026-12-02",
+    dateModified: "2026-12-02",
+    relatedSlugs: ["plantillas-seguridad-e-higiene-excel", "app-inspecciones-seguridad-qr", "formato-inspeccion-de-extintores"],
+  },
+  {
+    slug: "formato-inspeccion-de-extintores",
+    title: "Formato de inspección de extintores: checklist mensual e inventario",
+    seoTitle: "Formato de inspección de extintores en Excel: checklist mensual",
+    description:
+      "Checklist mensual de extintores e inventario con vencimientos de mantenimiento y prueba hidráulica, con lo que piden la NOM-002-STPS-2010 y la norma argentina.",
+    datePublished: "2026-12-02",
+    dateModified: "2026-12-02",
+    relatedSlugs: ["app-inspecciones-seguridad-qr", "gestion-desvios-seguridad-industrial", "registro-entrega-epp"],
+  },
+  {
+    slug: "reporte-actos-y-condiciones-inseguras",
+    title: "Reporte de actos y condiciones inseguras: tarjeta y seguimiento en Excel",
+    seoTitle: "Formato de reporte de actos y condiciones inseguras en Excel",
+    description:
+      "Tarjeta para reportar actos y condiciones inseguras y una hoja para seguir cada reporte hasta el cierre verificado, con lo que piden Perú y Colombia.",
+    datePublished: "2026-12-02",
+    dateModified: "2026-12-02",
+    relatedSlugs: ["gestion-desvios-seguridad-industrial", "reporte-de-incidentes-y-accidentes", "indicadores-de-sst-excel"],
+  },
+  {
+    slug: "permiso-de-trabajo-en-caliente",
+    title: "Permiso de trabajo en caliente: formato y qué pide cada país",
+    seoTitle: "Permiso de trabajo en caliente: formato en Excel",
+    description:
+      "Formato de permiso de trabajo en caliente para soldadura, corte y amolado: verificaciones, vigía, cierre y firmas, con lo que piden la NOM-027-STPS-2008 y el DS 024-2016-EM.",
+    datePublished: "2026-12-02",
+    dateModified: "2026-12-02",
+    relatedSlugs: ["plantillas-seguridad-e-higiene-excel", "app-inspecciones-seguridad-qr", "reporte-actos-y-condiciones-inseguras"],
+  },
+  {
     slug: "plantillas-seguridad-e-higiene-excel",
     title: "Plantillas de seguridad e higiene y SST en Excel para descargar",
     seoTitle: "Plantillas de seguridad e higiene y SST en Excel",

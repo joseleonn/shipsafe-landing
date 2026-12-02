@@ -142,6 +142,30 @@ const GRUPOS: { titulo: string; items: Plantilla[] }[] = [
         archivos: [{ label: "Excel", href: "/recursos/indicadores-sst-shipsafe.xlsx" }],
       },
       {
+        nombre: "Reporte de actos y condiciones inseguras",
+        para: "La tarjeta para reportar en el momento y el seguimiento de cada reporte hasta el cierre verificado.",
+        articulo: { href: "/reporte-actos-y-condiciones-inseguras", label: "Tarjeta y seguimiento" },
+        archivos: [{ label: "Excel", href: "/recursos/reporte-actos-condiciones-inseguras-shipsafe.xlsx" }],
+      },
+      {
+        nombre: "Registro de entrega de EPP",
+        para: "Cada entrega con la firma del trabajador, el motivo y la fecha de la próxima reposición, para varias sedes.",
+        articulo: { href: "/registro-entrega-epp", label: "Qué pide cada país" },
+        archivos: [{ label: "Excel", href: "/recursos/registro-entrega-epp-shipsafe.xlsx" }],
+      },
+      {
+        nombre: "Inspección de extintores",
+        para: "Checklist mensual por extintor e inventario con los vencimientos de mantenimiento y prueba hidráulica.",
+        articulo: { href: "/formato-inspeccion-de-extintores", label: "Qué se revisa" },
+        archivos: [{ label: "Excel", href: "/recursos/inspeccion-extintores-shipsafe.xlsx" }],
+      },
+      {
+        nombre: "Permiso de trabajo en caliente",
+        para: "Verificaciones antes de la primera chispa, vigía, cierre con inspección posterior y firmas, más un registro de permisos.",
+        articulo: { href: "/permiso-de-trabajo-en-caliente", label: "Qué pide cada país" },
+        archivos: [{ label: "Excel", href: "/recursos/permiso-trabajo-en-caliente-shipsafe.xlsx" }],
+      },
+      {
         nombre: "Registro de desvíos",
         para: "Cada desvío con responsable, fecha límite, estado y verificación del cierre, con indicadores calculados.",
         articulo: { href: "/gestion-desvios-seguridad-industrial", label: "Gestión de desvíos" },
