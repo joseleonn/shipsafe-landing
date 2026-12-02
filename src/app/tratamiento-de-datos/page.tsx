@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   description:
     "Anexo que regula el tratamiento de datos personales que SHIPSAFE realiza por cuenta de la organización usuaria, conforme al art. 25 de la Ley 25.326.",
   alternates: { canonical: "/tratamiento-de-datos" },
+  // Páginas legales fuera de Google (02/12/2026): aparecían como enlace en la
+  // búsqueda de la marca en lugar de páginas útiles. Siguen enlazadas en el pie.
+  robots: { index: false, follow: true },
 };
 
 const SUBENCARGADOS = [

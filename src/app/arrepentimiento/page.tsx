@@ -10,6 +10,9 @@ export const metadata: Metadata = {
   description:
     "Revocá la contratación de SHIPSAFE dentro de los 10 días corridos, sin costo y sin tener que justificar el motivo. Disposición 954/2025.",
   alternates: { canonical: "/arrepentimiento" },
+  // Páginas legales fuera de Google (02/12/2026): aparecían como enlace en la
+  // búsqueda de la marca en lugar de páginas útiles. Siguen enlazadas en el pie.
+  robots: { index: false, follow: true },
 };
 
 export default function Arrepentimiento() {

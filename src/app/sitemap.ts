@@ -56,29 +56,5 @@ export default async function sitemap(): Promise<MetadataRoute.Sitemap> {
       changeFrequency: "weekly",
       priority: 0.9,
     },
-    {
-      url: `${SITE.url}/politica-privacidad`,
-      lastModified: new Date("2026-08-27"),
-      changeFrequency: "yearly",
-      priority: 0.3,
-    },
-    {
-      url: `${SITE.url}/terminos`,
-      lastModified: new Date("2026-08-27"),
-      changeFrequency: "yearly",
-      priority: 0.3,
-    },
-    {
-      url: `${SITE.url}/tratamiento-de-datos`,
-      lastModified: new Date("2026-08-27"),
-      changeFrequency: "yearly",
-      priority: 0.3,
-    },
-    {
-      url: `${SITE.url}/arrepentimiento`,
-      lastModified: new Date("2026-08-27"),
-      changeFrequency: "yearly",
-      priority: 0.3,
-    },
   ];
 }

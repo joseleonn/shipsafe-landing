@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   description:
     "Qué datos personales trata SHIPSAFE, para qué, dónde están alojados y qué derechos tienen las personas sobre ellos. Ley 25.326.",
   alternates: { canonical: "/politica-privacidad" },
+  // Páginas legales fuera de Google (02/12/2026): aparecían como enlace en la
+  // búsqueda de la marca en lugar de páginas útiles. Siguen enlazadas en el pie.
+  robots: { index: false, follow: true },
 };
 
 export default function PoliticaPrivacidad() {

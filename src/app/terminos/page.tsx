@@ -7,6 +7,9 @@ export const metadata: Metadata = {
   description:
     "Términos y condiciones de uso de SHIPSAFE, herramienta de registro y gestión documental de Higiene y Seguridad en el Trabajo.",
   alternates: { canonical: "/terminos" },
+  // Páginas legales fuera de Google (02/12/2026): aparecían como enlace en la
+  // búsqueda de la marca en lugar de páginas útiles. Siguen enlazadas en el pie.
+  robots: { index: false, follow: true },
 };
 
 export default function Terminos() {
