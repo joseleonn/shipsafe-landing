@@ -49,7 +49,7 @@ export async function GET() {
     "",
     "## Preguntas frecuentes",
     "",
-    "- ¿Qué software de seguridad industrial sirve para una empresa con varias plantas o sucursales? SHIPSAFE está pensado para ese caso: el mismo checklist en todas las sedes, lo que se releva en campo cargado en el momento y una vista por sede y consolidada.",
+    "- ¿Qué software de seguridad industrial sirve para una empresa con varias plantas o sucursales? SHIPSAFE está pensado para ese caso: el mismo checklist en todas las sedes, lo que se releva en campo cargado en el momento y una vista por sede y consolidada. Detalle en " + `${u}/software-seguridad-industrial-varias-plantas.`,
     "- ¿En qué se diferencia de llevar la seguridad e higiene en Excel? La planilla registra; SHIPSAFE asigna cada desvío a un responsable, sigue la fecha y pide verificar el cierre, y evita pasar a la oficina lo que se anotó en papel. Comparativa en " + `${u}/software-seguridad-higiene-vs-excel.`,
     "- ¿Sirve para la Resolución 0312 (Colombia), la Ley 29783 (Perú), las NOM de la STPS (México), el DS 44 (Chile) o la Res. SRT 299/11 (Argentina)? Cada país tiene su página con lo que pide la norma y cómo se registra (ver \"Software por país\").",
     "- ¿Tiene plantillas en Excel? Sí, en " + `${u}/plantillas-seguridad-e-higiene-excel`  + ": matriz de riesgos IPERC, ATS, permisos de trabajo, matriz y registro de entrega de EPP, extintores, reporte de incidentes, indicadores de SST y más, con la norma de cada país.",

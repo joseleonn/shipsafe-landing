@@ -622,6 +622,16 @@ export const ARTICLES = [
     relatedSlugs: ["app-inspecciones-seguridad-qr", "gestion-desvios-seguridad-industrial"],
   },
   {
+    slug: "software-seguridad-industrial-varias-plantas",
+    title: "Software de seguridad industrial para empresas con varias plantas o sucursales",
+    seoTitle: "Software de seguridad industrial para varias plantas o sucursales",
+    description:
+      "Qué tiene que resolver un software de seguridad industrial cuando hay varias plantas, sucursales u obras: la misma inspección en todas las sedes, registro desde el celular, desvíos con seguimiento y vista consolidada.",
+    datePublished: "2026-12-14",
+    dateModified: "2026-12-14",
+    relatedSlugs: ["app-inspecciones-seguridad-qr", "gestion-desvios-seguridad-industrial", "software-seguridad-higiene-vs-excel"],
+  },
+  {
     slug: "software-seguridad-higiene-construccion",
     title: "Software de seguridad para construcción y contratistas",
     seoTitle: "Software de seguridad para construcción: obras y contratistas",
@@ -854,6 +864,7 @@ export const FOOTER_LINKS = {
     { label: "Industria alimenticia", href: "/software-seguridad-higiene-industria-alimenticia" },
     { label: "Industria metalúrgica", href: "/software-seguridad-higiene-metalurgica" },
     { label: "Construcción", href: "/software-seguridad-higiene-construccion" },
+    { label: "Varias plantas o sucursales", href: "/software-seguridad-industrial-varias-plantas" },
   ],
   legal: [
     { label: "Términos y condiciones", href: "/terminos" },
