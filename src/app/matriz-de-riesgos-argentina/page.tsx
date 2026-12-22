@@ -16,18 +16,18 @@ const article = ARTICLES.find((a) => a.slug === SLUG)!;
  * Fuente: Res. SRT 905/2015 (argentina.gob.ar, norma 246509), leída el 22/12:
  * art. 6; Anexo I, ítems 2, 2.1 (nómina de expuestos), 2.2 (RGRL), 2.3 y 5;
  * Anexo II, ítems 9, 10, 12 y 16.
- * No se fija un método de evaluación: la 905/15 no lo impone.
+ * El ítem 2.3 no nombra un método de evaluación; no se afirma nada más que eso.
  */
 const FAQS = [
   {
     question: "¿Es obligatoria la matriz de riesgos en Argentina?",
     answer:
-      "La Resolución SRT 905/2015 pide relevar y confeccionar, por establecimiento, un Mapa de Riesgos que incluye el análisis y evaluación de riesgos por puesto de trabajo con las medidas preventivas (Anexo I, ítems 2 y 2.3). La matriz de riesgos es la forma más común de hacer ese análisis.",
+      "La Resolución SRT 905/2015 pide relevar y confeccionar, por establecimiento, un Mapa de Riesgos que incluye el análisis y evaluación de riesgos por puesto de trabajo con las medidas preventivas (Anexo I, ítems 2 y 2.3). La matriz de riesgos es una forma de hacer y documentar ese análisis.",
   },
   {
     question: "¿Qué método de evaluación hay que usar?",
     answer:
-      "La Resolución SRT 905/2015 no fija un método. Lo elige el servicio de higiene y seguridad; lo habitual es una matriz de probabilidad por severidad, como la de la plantilla.",
+      "El ítem 2.3 del Anexo I de la Resolución SRT 905/2015 pide el análisis y la evaluación de riesgos por puesto con las medidas preventivas, sin nombrar un método. La plantilla usa una matriz de probabilidad por severidad.",
   },
   {
     question: "¿Qué más incluye el Mapa de Riesgos?",
@@ -60,9 +60,9 @@ export default function Page() {
   return (
     <ArticleLayout slug={SLUG} eyebrow="Argentina" faqs={FAQS} plantilla>
       <p>
-        En Argentina, la matriz de riesgos es la forma habitual de cumplir con el análisis y
-        evaluación de riesgos por puesto de trabajo que pide la Resolución SRT 905/2015 como parte
-        del Mapa de Riesgos de cada establecimiento. La{" "}
+        En Argentina, la Resolución SRT 905/2015 pide, como parte del Mapa de Riesgos de cada
+        establecimiento, el análisis y evaluación de riesgos por puesto de trabajo con las medidas
+        preventivas. La matriz de riesgos es una forma de hacer y documentar ese análisis. La{" "}
         <a href="/recursos/matriz-de-riesgos-shipsafe.xlsx">plantilla en Excel</a> evalúa cada
         peligro por probabilidad y severidad y registra los controles. Abajo está qué pide la
         resolución y cómo se conecta con el RGRL, la capacitación y la investigación de
@@ -132,8 +132,9 @@ export default function Page() {
           los que está expuesto.
         </li>
         <li>
-          <strong>Evaluación.</strong> Probabilidad por severidad, con el criterio que defina el
-          servicio de higiene y seguridad. La resolución no impone un método.
+          <strong>Evaluación.</strong> En la plantilla, probabilidad por severidad. El ítem 2.3 de
+          la resolución no nombra un método: el criterio lo define el servicio de higiene y
+          seguridad.
         </li>
         <li>
           <strong>Medidas preventivas</strong> para cada riesgo, con responsable y fecha.

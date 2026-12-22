@@ -15,15 +15,15 @@ const article = ARTICLES.find((a) => a.slug === SLUG)!;
  * Fuentes leídas el 22/12 en argentina.gob.ar: Res. SRT 51/97 (norma 44588), arts.
  * 1 a 4 y Anexo I; Res. SRT 319/99 (norma 59941), arts. 5 y 6 y Anexo II; Res. SRT
  * 35/98 (norma 50188), programa único.
- * El art. 2 se cita con los casos que devolvió la lectura del 22/12 (excavación,
- * demolición, más de 1.000 m² cubiertos, cerca de media o alta tensión, y los que
- * indique la ART).
+ * Art. 2, incisos a) a e), releído el 22/12: excavación, demolición, más de
+ * 1.000 m² cubiertos o más de 4 m de altura desde la cota cero, sobre o cerca de
+ * líneas o equipos de media o alta tensión, y las que la ART considere pertinentes.
  */
 const FAQS = [
   {
     question: "¿Cuándo hace falta un programa de seguridad?",
     answer:
-      "Según el artículo 2 de la Resolución SRT 51/97, en las obras con excavación, demolición, más de 1.000 m² de superficie cubierta o trabajos cerca de líneas de media o alta tensión, además de las que indique la ART.",
+      "Según el artículo 2 de la Resolución SRT 51/97, en las obras con excavación, demolición, más de 1.000 m² de superficie cubierta o más de 4 m de altura desde la cota cero, trabajos sobre o cerca de líneas o equipos de media o alta tensión, y las que la ART considere pertinentes.",
   },
   {
     question: "¿Quién lo firma?",
@@ -94,8 +94,8 @@ export default function Page() {
             <td>Res. SRT 51/97, art. 2</td>
             <td>
               Programa de seguridad en las obras con excavación, demolición, más de 1.000 m² de
-              superficie cubierta o trabajos cerca de líneas de media o alta tensión, y en las que
-              indique la ART.
+              superficie cubierta o más de 4 m de altura desde la cota cero, trabajos sobre o cerca
+              de líneas o equipos de media o alta tensión, y las que la ART considere pertinentes.
             </td>
           </tr>
           <tr>

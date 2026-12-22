@@ -114,17 +114,17 @@ export default function Page() {
           <tr>
             <td>a)</td>
             <td>Examen preocupacional y revisación periódica del personal.</td>
-            <td>Exámenes médicos del sistema de riesgos del trabajo.</td>
+            <td>—</td>
           </tr>
           <tr>
             <td>c)</td>
             <td>Instalar los equipos necesarios para la renovación del aire.</td>
-            <td>Dec. 351/79.</td>
+            <td>—</td>
           </tr>
           <tr>
             <td>e)</td>
             <td>Evitar la acumulación de desechos y residuos que sean un riesgo.</td>
-            <td>Orden y limpieza en las inspecciones.</td>
+            <td>—</td>
           </tr>
           <tr>
             <td>i)</td>

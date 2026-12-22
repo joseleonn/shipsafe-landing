@@ -34,7 +34,7 @@ const FAQS = [
   {
     question: "¿La plantilla reemplaza al protocolo oficial?",
     answer:
-      "No. Sirve para relevar y ordenar los datos con los mismos campos del instructivo. El informe lo firma el profesional que hizo la medición, en el formato oficial.",
+      "No. Sirve para relevar y ordenar los datos con los mismos campos del instructivo. El informe se presenta en el formato oficial de la resolución.",
   },
 ];
 
@@ -132,7 +132,7 @@ export default function Page() {
         <Link href="/software-seguridad-e-higiene-argentina">
           software de seguridad e higiene en Argentina
         </Link>
-        . El otro protocolo que se pide todos los años es el de{" "}
+        . El otro protocolo con validez de 12 meses es el de{" "}
         <Link href="/protocolo-medicion-iluminacion">medición de iluminación</Link>, y los dos
         forman parte de lo que releva el{" "}
         <Link href="/rgrl-relevamiento-general-de-riesgos-laborales">RGRL</Link>.
