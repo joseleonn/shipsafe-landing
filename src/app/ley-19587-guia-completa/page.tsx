@@ -236,9 +236,12 @@ export default function Page() {
           <tr>
             <td>905/15</td>
             <td>
-              Funciones de los servicios de higiene y seguridad y de medicina del trabajo.
+              Funciones de los servicios de higiene y seguridad y de medicina del trabajo, entre
+              ellas el Mapa de Riesgos por establecimiento.
             </td>
-            <td>—</td>
+            <td>
+              <Link href="/matriz-de-riesgos-argentina">Matriz de riesgos</Link>
+            </td>
           </tr>
           <tr>
             <td>37/10 y 81/19</td>

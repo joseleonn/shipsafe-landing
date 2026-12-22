@@ -643,6 +643,16 @@ export const ARTICLES = [
     relatedSlugs: ["software-seguridad-e-higiene-argentina", "registro-entrega-epp", "formato-inspeccion-de-extintores"],
   },
   {
+    slug: "matriz-de-riesgos-argentina",
+    title: "Matriz de riesgos en Argentina: qué pide la Res. SRT 905/15 y plantilla en Excel",
+    seoTitle: "Matriz de riesgos de higiene y seguridad en Argentina (Res. SRT 905/15)",
+    description:
+      "La matriz de riesgos en Argentina: el análisis por puesto del Mapa de Riesgos que pide la Res. SRT 905/2015, cómo se arma, cómo se conecta con el RGRL y la capacitación, y plantilla en Excel.",
+    datePublished: "2026-12-22",
+    dateModified: "2026-12-22",
+    relatedSlugs: ["rgrl-relevamiento-general-de-riesgos-laborales", "arbol-de-causas-investigacion-de-accidentes", "software-seguridad-e-higiene-argentina"],
+  },
+  {
     slug: "programa-de-seguridad-res-51-97",
     title: "Programa de seguridad de obra (Res. SRT 51/97): qué lleva y plantilla en Excel",
     seoTitle: "Programa de seguridad Res. SRT 51/97: contenido, 35/98, 319/99 y plantilla",

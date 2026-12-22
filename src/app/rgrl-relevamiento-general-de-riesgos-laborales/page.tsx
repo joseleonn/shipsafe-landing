@@ -205,6 +205,10 @@ export default function Page() {
           , para lo que se detecta en las recorridas.
         </li>
         <li>
+          La <Link href="/matriz-de-riesgos-argentina">matriz de riesgos por puesto</Link>, que
+          junto con el RGRL forma el Mapa de Riesgos de la Res. SRT 905/15.
+        </li>
+        <li>
           Protocolos de medición de{" "}
           <Link href="/protocolo-medicion-ruido">ruido</Link> e{" "}
           <Link href="/protocolo-medicion-iluminacion">iluminación</Link>, que valen 12 meses.
