@@ -2,19 +2,56 @@ import type { Metadata } from "next";
 import Link from "next/link";
 import { SITE, ARTICLES, OG_IMAGE } from "@/lib/constants";
 import ArticleLayout from "@/components/ArticleLayout";
+import AvisoNormativa from "@/components/AvisoNormativa";
 
-const article = ARTICLES.find(
-  (a) => a.slug === "ley-19587-guia-completa",
-)!;
+const SLUG = "ley-19587-guia-completa";
+const article = ARTICLES.find((a) => a.slug === SLUG)!;
+
+/**
+ * Guía de la Ley 19.587, reescrita el 22/12/2026. "ley 19587" tiene de 1.000 a
+ * 10.000 búsquedas por mes en Argentina (Planificador, dic 2025 a nov 2026) y la
+ * página estaba en posición 45 para Argentina. La versión de abril tenía datos sin
+ * fuente (sanciones, alícuota) y describía mal la Res. SRT 905/15.
+ *
+ * Fuentes leídas el 22/12 en argentina.gob.ar:
+ * - Ley 19.587 (norma 17612): sanción 21/4/1972, BO 28/4/1972; arts. 1, 2, 4, 5 a)
+ *   y g), 8 a) a d), 9 a), c), e), i), k), l) y 10 a), b), d).
+ * - "Higiene y seguridad en el trabajo: normativa nacional": Dec. 351/79, 911/96,
+ *   617/97, 249/07, 1338/96; Res. SRT 463/09, 529/09, 741/10, 37/10 y 81/19.
+ * - Res. SRT 299/11, 84/12, 85/12, 905/15, 463/09 y 529/09: ver las páginas
+ *   propias de cada una, donde están las lecturas.
+ */
+const FAQS = [
+  {
+    question: "¿Qué es la Ley 19.587?",
+    answer:
+      "Es la Ley de Higiene y Seguridad en el Trabajo de Argentina, sancionada el 21 de abril de 1972. Fija las condiciones de higiene y seguridad que se aplican en todo el territorio del país, y su reglamentación general es el Decreto 351/79.",
+  },
+  {
+    question: "¿Cuál es el objetivo de la Ley 19.587?",
+    answer:
+      "Según el artículo 4, proteger la vida y preservar y mantener la integridad psicofísica de los trabajadores, y prevenir, reducir, eliminar o aislar los riesgos de los centros o puestos de trabajo, entre otros.",
+  },
+  {
+    question: "¿Qué decreto reglamenta la Ley 19.587?",
+    answer:
+      "El Decreto 351/79, para todas las actividades en general. La construcción tiene su propio reglamento (Decreto 911/96), igual que la actividad agraria (Decreto 617/97) y la minera (Decreto 249/07).",
+  },
+  {
+    question: "¿Qué obligaciones tiene el trabajador?",
+    answer:
+      "El artículo 10 le pide, entre otras cosas, cumplir las normas de higiene y seguridad, someterse a los exámenes médicos preventivos o periódicos y colaborar en los programas de formación en higiene y seguridad.",
+  },
+];
 
 export const metadata: Metadata = {
   title: `${article.seoTitle ?? article.title} | ${SITE.name}`,
   description: article.description,
-  alternates: { canonical: `/${article.slug}` },
+  alternates: { canonical: `/${SLUG}` },
   openGraph: {
     title: article.title,
     description: article.description,
-    url: `${SITE.url}/${article.slug}`,
+    url: `${SITE.url}/${SLUG}`,
     type: "article",
     locale: "es_AR",
     siteName: SITE.name,
@@ -24,164 +61,230 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return (
-    <ArticleLayout slug="ley-19587-guia-completa">
-      <h2>¿Qué es la Ley 19.587?</h2>
+    <ArticleLayout slug={SLUG} eyebrow="Argentina" faqs={FAQS}>
       <p>
-        La <strong>Ley 19.587 de Higiene y Seguridad en el Trabajo</strong> es
-        el marco legal fundamental que regula las condiciones de seguridad e
-        higiene en todos los establecimientos y explotaciones donde se realicen
-        tareas laborales en Argentina. Fue sancionada en 1972 y sigue vigente
-        como base de toda la normativa de seguridad laboral del país.
-      </p>
-      <p>
-        Su objetivo principal es proteger la vida, preservar la integridad
-        psicofísica de los trabajadores, prevenir accidentes y enfermedades
-        profesionales, y promover la capacitación del personal en materia de
-        higiene y seguridad.
+        La Ley 19.587 es la Ley de Higiene y Seguridad en el Trabajo de Argentina. Se sancionó el 21
+        de abril de 1972 y fija las condiciones de higiene y seguridad que se aplican en todo el
+        país. Su reglamentación general es el Decreto 351/79, y alrededor de los dos hay
+        resoluciones de la SRT que bajan las obligaciones a formularios concretos: la constancia de
+        EPP, el RGRL, los protocolos de medición. Abajo está qué dice la ley, artículo por
+        artículo, y dónde sigue cada obligación.
       </p>
 
-      <h2>¿A quién aplica?</h2>
+      <h2>Ámbito y definiciones (arts. 1 y 2)</h2>
       <p>
-        A <strong>todos los establecimientos</strong> donde se desarrollen
-        actividades laborales, sin importar el tamaño, rubro o cantidad de
-        empleados. Esto incluye fábricas, oficinas, comercios, obras de
-        construcción y cualquier lugar de trabajo.
+        Las condiciones de higiene y seguridad de la ley se aplican en todo el territorio de la
+        República (art. 1). Para la ley, establecimiento, explotación, centro de trabajo o puesto
+        de trabajo es todo lugar destinado a realizar tareas, y empleador es quien utiliza la
+        actividad de una o más personas en virtud de un contrato o relación de trabajo (art. 2).
       </p>
 
-      <h2>Obligaciones principales del empleador</h2>
-      <p>La ley establece que el empleador debe:</p>
+      <h2>Objetivos y principios (arts. 4 y 5)</h2>
+      <p>Entre los objetivos del artículo 4 están:</p>
       <ul>
-        <li>
-          <strong>Adoptar medidas de seguridad</strong> para proteger la vida y
-          la integridad de los trabajadores.
-        </li>
-        <li>
-          <strong>Mantener en buen estado</strong> las instalaciones, equipos y
-          útiles de trabajo.
-        </li>
-        <li>
-          <strong>Capacitar al personal</strong> sobre los riesgos específicos
-          de su puesto de trabajo.
-        </li>
-        <li>
-          <strong>Proveer elementos de protección personal (EPP)</strong>{" "}
-          adecuados al riesgo, sin costo para el trabajador.
-        </li>
-        <li>
-          <strong>Realizar exámenes médicos</strong> preocupacionales,
-          periódicos y de egreso.
-        </li>
-        <li>
-          <strong>Denunciar accidentes y enfermedades profesionales</strong>{" "}
-          ante las autoridades competentes.
-        </li>
-        <li>
-          <strong>Llevar registros</strong> de todas las acciones de seguridad e
-          higiene realizadas.
-        </li>
-      </ul>
-
-      <h2>El Decreto 351/79: la reglamentación</h2>
-      <p>
-        El <strong>Decreto 351/79</strong> reglamenta la Ley 19.587 y establece
-        los requisitos técnicos específicos que los empleadores deben cumplir.
-        Abarca temas como:
-      </p>
-      <ul>
-        <li>Condiciones de higiene en los ambientes de trabajo</li>
-        <li>Contaminantes químicos y biológicos</li>
-        <li>Ventilación, iluminación y ruido</li>
-        <li>Protección contra incendios</li>
-        <li>Instalaciones eléctricas</li>
-        <li>Máquinas y herramientas</li>
-        <li>Ergonomía y carga térmica</li>
-      </ul>
-
-      <h2>Resoluciones SRT complementarias</h2>
-      <p>
-        Además de la ley y su decreto, la{" "}
-        <Link href="/que-es-srt-argentina">
-          Superintendencia de Riesgos del Trabajo (SRT)
-        </Link>{" "}
-        emite resoluciones que actualizan y amplían los requisitos. Las más
-        relevantes para la operación diaria son:
-      </p>
-      <ul>
-        <li>
-          <strong>Res. SRT 299/11</strong>: Obligatoriedad del registro de
-          entrega de elementos de protección personal con firma del trabajador.
-        </li>
-        <li>
-          <strong>Res. SRT 463/09</strong>: Relevamiento General de Riesgos
-          Laborales, a presentar ante la ART. Ver la{" "}
-          <Link href="/rgrl-relevamiento-general-de-riesgos-laborales">
-            guía del RGRL
-          </Link>
-          .
-        </li>
-        <li>
-          <strong>Res. SRT 85/2012 y 84/2012</strong>: Protocolos obligatorios
-          de medición de ruido y de iluminación en el ambiente laboral.
-        </li>
-        <li>
-          <strong>Res. SRT 905/15</strong>: Funciones que deben desarrollar los
-          Servicios de Higiene y Seguridad en el Trabajo y de Medicina del
-          Trabajo.
-        </li>
-      </ul>
-
-      <h2>¿Qué pasa si no cumplís?</h2>
-      <p>El incumplimiento puede derivar en:</p>
-      <ul>
-        <li>
-          <strong>Multas económicas</strong> de la SRT proporcionales a la
-          gravedad de la infracción.
-        </li>
-        <li>
-          <strong>Clausura del establecimiento</strong> en casos de riesgo
-          grave e inminente.
-        </li>
-        <li>
-          <strong>Responsabilidad civil y penal</strong> en caso de accidentes
-          laborales donde se demuestre negligencia.
-        </li>
-        <li>
-          <strong>Incremento de la alícuota de la ART</strong> por alta
-          siniestralidad.
-        </li>
-      </ul>
-
-      <h2>Cómo facilitar el cumplimiento</h2>
-      <p>
-        El mayor desafío no es conocer la ley sino{" "}
-        <strong>demostrar que se cumple</strong>. Eso requiere registros,
-        trazabilidad y documentación accesible. Un{" "}
-        <Link href="/software-seguridad-higiene-vs-excel">
-          software de seguridad e higiene
-        </Link>{" "}
-        permite:
-      </p>
-      <ul>
-        <li>Registrar inspecciones con evidencia fotográfica y timestamp</li>
-        <li>Documentar entregas de EPP con firma digital del trabajador</li>
-        <li>
-          Programar y registrar capacitaciones con asistencia verificable
-        </li>
-        <li>
-          Llevar mediciones ambientales comparadas contra los límites legales
-        </li>
-        <li>Generar reportes listos para presentar ante la ART o auditorías</li>
-        <li>
-          Gestionar{" "}
-          <Link href="/gestion-desvios-seguridad-industrial">desvíos</Link> con
-          seguimiento hasta el cierre
-        </li>
+        <li>Proteger la vida y preservar y mantener la integridad psicofísica de los trabajadores.</li>
+        <li>Prevenir, reducir, eliminar o aislar los riesgos de los centros o puestos de trabajo.</li>
       </ul>
       <p>
-        La clave es que los datos se generen directamente desde la operación
-        diaria, no que alguien los cargue después en una planilla. Así el
-        cumplimiento es un subproducto del trabajo, no una tarea extra.
+        Y entre los principios del artículo 5, la creación de servicios de higiene y seguridad en
+        el trabajo y la realización de estadísticas normalizadas de accidentes y enfermedades del
+        trabajo.
       </p>
+
+      <h2>Obligaciones del empleador (arts. 8 y 9)</h2>
+      <p>
+        El artículo 8 le pide adoptar las medidas adecuadas de higiene y seguridad en:
+      </p>
+      <ul>
+        <li>La construcción, adaptación, instalación y equipamiento de los lugares de trabajo.</li>
+        <li>La colocación y el mantenimiento de resguardos y protectores de maquinarias.</li>
+        <li>El suministro y mantenimiento de los equipos de protección personal.</li>
+        <li>Las operaciones y procesos de trabajo.</li>
+      </ul>
+      <p>El artículo 9 suma obligaciones específicas. Algunas, y dónde siguen:</p>
+      <table>
+        <thead>
+          <tr>
+            <th>Art. 9</th>
+            <th>Obligación</th>
+            <th>Dónde sigue</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>a)</td>
+            <td>Examen preocupacional y revisación periódica del personal.</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td>c)</td>
+            <td>Instalar los equipos necesarios para la renovación del aire.</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td>e)</td>
+            <td>Evitar la acumulación de desechos y residuos que sean un riesgo.</td>
+            <td>—</td>
+          </tr>
+          <tr>
+            <td>i)</td>
+            <td>Disponer de medios para la inmediata prestación de primeros auxilios.</td>
+            <td>
+              <Link href="/blog/inspeccion-de-botiquin-checklist">Inspección de botiquín</Link>.
+            </td>
+          </tr>
+          <tr>
+            <td>k)</td>
+            <td>Promover la capacitación del personal en higiene y seguridad.</td>
+            <td>Plan de capacitación con registro de asistentes.</td>
+          </tr>
+          <tr>
+            <td>l)</td>
+            <td>Denunciar accidentes y enfermedades del trabajo.</td>
+            <td>
+              <Link href="/reporte-de-incidentes-y-accidentes">Reporte de incidentes</Link> e{" "}
+              <Link href="/calculadora-indices-accidentabilidad">índices de accidentabilidad</Link>.
+            </td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Obligaciones del trabajador (art. 10)</h2>
+      <ul>
+        <li>Cumplir las normas de higiene y seguridad.</li>
+        <li>Someterse a los exámenes médicos preventivos o periódicos.</li>
+        <li>Colaborar en los programas de formación y educación en higiene y seguridad.</li>
+      </ul>
+
+      <h2>Los decretos que la reglamentan</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Decreto</th>
+            <th>Para qué actividad</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>351/79</td>
+            <td>Todas, en general. Por ejemplo, el Anexo VII trata la protección contra incendios.</td>
+          </tr>
+          <tr>
+            <td>911/96</td>
+            <td>Construcción.</td>
+          </tr>
+          <tr>
+            <td>617/97</td>
+            <td>Actividad agraria.</td>
+          </tr>
+          <tr>
+            <td>249/07</td>
+            <td>Actividad minera.</td>
+          </tr>
+          <tr>
+            <td>1338/96</td>
+            <td>Los servicios de higiene y seguridad y de medicina del trabajo.</td>
+          </tr>
+        </tbody>
+      </table>
+
+      <h2>Las resoluciones de la SRT que se usan todos los días</h2>
+      <table>
+        <thead>
+          <tr>
+            <th>Resolución</th>
+            <th>Qué pide</th>
+            <th>Guía y plantilla</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>299/11</td>
+            <td>Constancia de entrega de ropa de trabajo y EPP, una por trabajador.</td>
+            <td>
+              <Link href="/blog/constancia-entrega-epp-res-srt-299-11">Constancia 299/11</Link>
+            </td>
+          </tr>
+          <tr>
+            <td>463/09 y 529/09</td>
+            <td>Relevamiento General de Riesgos Laborales (RGRL) ante la ART.</td>
+            <td>
+              <Link href="/rgrl-relevamiento-general-de-riesgos-laborales">Guía del RGRL</Link>
+            </td>
+          </tr>
+          <tr>
+            <td>84/12</td>
+            <td>Protocolo de medición de iluminación; la medición vale 12 meses.</td>
+            <td>
+              <Link href="/protocolo-medicion-iluminacion">Protocolo de iluminación</Link>
+            </td>
+          </tr>
+          <tr>
+            <td>85/12</td>
+            <td>Protocolo de medición de ruido; la medición vale 12 meses.</td>
+            <td>
+              <Link href="/protocolo-medicion-ruido">Protocolo de ruido</Link>
+            </td>
+          </tr>
+          <tr>
+            <td>51/97, 35/98 y 319/99</td>
+            <td>Aviso de obra y programa de seguridad en construcción.</td>
+            <td>
+              <Link href="/programa-de-seguridad-res-51-97">Programa de seguridad</Link>
+            </td>
+          </tr>
+          <tr>
+            <td>905/15</td>
+            <td>
+              Funciones de los servicios de higiene y seguridad y de medicina del trabajo, entre
+              ellas el Mapa de Riesgos por establecimiento.
+            </td>
+            <td>
+              <Link href="/matriz-de-riesgos-argentina">Matriz de riesgos</Link>
+            </td>
+          </tr>
+          <tr>
+            <td>37/10 y 81/19</td>
+            <td>Declaración de agentes de riesgo.</td>
+            <td>—</td>
+          </tr>
+        </tbody>
+      </table>
+      <p>
+        Para la protección contra incendios del Decreto 351/79 está la{" "}
+        <Link href="/calculadora-carga-de-fuego">calculadora de carga de fuego</Link>, y para los
+        matafuegos, el{" "}
+        <Link href="/formato-inspeccion-de-extintores">formato de inspección de extintores</Link>.
+        Todas las plantillas están en{" "}
+        <Link href="/plantillas-seguridad-e-higiene-excel">plantillas en Excel</Link>.
+      </p>
+
+      <h2>Demostrar que se cumple</h2>
+      <p>
+        La ley dice qué hay que hacer. Lo que piden la ART, el cliente o un inspector es la
+        evidencia: la constancia firmada, la inspección con fecha, la medición vigente, lo que se
+        detectó mal y cuándo se corrigió. En una empresa con varias sedes, esa evidencia suele
+        estar repartida en planillas distintas.
+      </p>
+      <p>
+        SHIPSAFE registra en el momento las inspecciones con QR, los desvíos con responsable y
+        fecha hasta el cierre verificado, las entregas de EPP firmadas y las capacitaciones, por
+        sede y para toda la empresa. Ver{" "}
+        <Link href="/software-seguridad-e-higiene-argentina">
+          software de seguridad e higiene en Argentina
+        </Link>
+        .
+      </p>
+
+      <h2>Preguntas frecuentes</h2>
+      {FAQS.map((f) => (
+        <div key={f.question}>
+          <h3>{f.question}</h3>
+          <p>{f.answer}</p>
+        </div>
+      ))}
+
+      <AvisoNormativa />
     </ArticleLayout>
   );
 }

@@ -188,7 +188,8 @@ export default function Page() {
       </p>
       <ul>
         <li>
-          <Link href="/formato-inspeccion-de-extintores">Inspección de extintores</Link>.
+          <Link href="/formato-inspeccion-de-extintores">Inspección de extintores</Link> y la{" "}
+          <Link href="/calculadora-carga-de-fuego">calculadora de carga de fuego</Link>.
         </li>
         <li>
           <Link href="/registro-entrega-epp">Registro de entrega de EPP</Link> y la{" "}
@@ -202,6 +203,15 @@ export default function Page() {
             Reporte de actos y condiciones inseguras
           </Link>
           , para lo que se detecta en las recorridas.
+        </li>
+        <li>
+          La <Link href="/matriz-de-riesgos-argentina">matriz de riesgos por puesto</Link>, que
+          junto con el RGRL forma el Mapa de Riesgos de la Res. SRT 905/15.
+        </li>
+        <li>
+          Protocolos de medición de{" "}
+          <Link href="/protocolo-medicion-ruido">ruido</Link> e{" "}
+          <Link href="/protocolo-medicion-iluminacion">iluminación</Link>, que valen 12 meses.
         </li>
         <li>
           <Link href="/indicadores-de-sst-excel">Indicadores de SST</Link> y la{" "}

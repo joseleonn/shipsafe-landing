@@ -105,7 +105,9 @@ export default function Page() {
               Si el control lo hace el empleador, registro de inspecciones y tarjeta por equipo. En
               construcción, inspección de los equipos contra incendio al menos una vez al mes.
               Detalle en el{" "}
-              <Link href="/blog/checklist-control-extintores">checklist de matafuegos</Link>.
+              <Link href="/blog/checklist-control-extintores">checklist de matafuegos</Link>. El
+              potencial extintor mínimo sale de la carga de fuego: ver la{" "}
+              <Link href="/calculadora-carga-de-fuego">calculadora de carga de fuego</Link>.
             </td>
             <td>Dec. 351/79, arts. 184 y 185; Dec. 911/96, art. 90</td>
           </tr>

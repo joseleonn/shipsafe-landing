@@ -543,9 +543,10 @@ export const ARTICLES = [
   },
   {
     slug: "ley-19587-guia-completa",
-    title: "Ley 19.587: Guía Completa de Higiene y Seguridad en el Trabajo",
+    title: "Ley 19.587 de Higiene y Seguridad en el Trabajo: qué dice, artículo por artículo",
+    seoTitle: "Ley 19.587 de Higiene y Seguridad: resumen por artículo y decretos",
     description:
-      "Todo lo que necesitás saber sobre la Ley 19.587 de Higiene y Seguridad en el Trabajo en Argentina. Requisitos, obligaciones y cómo cumplir con la normativa.",
+      "Qué dice la Ley 19.587 de Higiene y Seguridad en el Trabajo: ámbito, objetivos, obligaciones del empleador (arts. 8 y 9) y del trabajador (art. 10), los decretos que la reglamentan y las resoluciones de la SRT que se usan todos los días.",
     datePublished: "2026-04-13",
     dateModified: "2026-12-22",
     relatedSlugs: ["rgrl-relevamiento-general-de-riesgos-laborales", "software-seguridad-e-higiene-argentina"],
@@ -640,6 +641,56 @@ export const ARTICLES = [
     datePublished: "2026-12-22",
     dateModified: "2026-12-22",
     relatedSlugs: ["software-seguridad-e-higiene-argentina", "registro-entrega-epp", "formato-inspeccion-de-extintores"],
+  },
+  {
+    slug: "matriz-de-riesgos-argentina",
+    title: "Matriz de riesgos en Argentina: qué pide la Res. SRT 905/15 y plantilla en Excel",
+    seoTitle: "Matriz de riesgos de higiene y seguridad en Argentina (Res. SRT 905/15)",
+    description:
+      "La matriz de riesgos en Argentina: el análisis por puesto del Mapa de Riesgos que pide la Res. SRT 905/2015, cómo se arma, cómo se conecta con el RGRL y la capacitación, y plantilla en Excel.",
+    datePublished: "2026-12-22",
+    dateModified: "2026-12-22",
+    relatedSlugs: ["rgrl-relevamiento-general-de-riesgos-laborales", "arbol-de-causas-investigacion-de-accidentes", "software-seguridad-e-higiene-argentina"],
+  },
+  {
+    slug: "programa-de-seguridad-res-51-97",
+    title: "Programa de seguridad de obra (Res. SRT 51/97): qué lleva y plantilla en Excel",
+    seoTitle: "Programa de seguridad Res. SRT 51/97: contenido, 35/98, 319/99 y plantilla",
+    description:
+      "Cuándo hace falta el programa de seguridad de la Res. SRT 51/97, qué lleva según el Anexo I, quién lo firma, el programa único de la 35/98 y las obras cortas de la 319/99. Con plantilla en Excel.",
+    datePublished: "2026-12-22",
+    dateModified: "2026-12-22",
+    relatedSlugs: ["software-seguridad-higiene-construccion", "rgrl-relevamiento-general-de-riesgos-laborales", "software-seguridad-e-higiene-argentina"],
+  },
+  {
+    slug: "protocolo-medicion-ruido",
+    title: "Protocolo de medición de ruido (Res. SRT 85/12): plantilla en Excel",
+    seoTitle: "Protocolo de ruido Res. SRT 85/12: qué lleva y plantilla Excel",
+    description:
+      "Qué pide el protocolo de medición de ruido de la Res. SRT 85/2012, qué datos lleva cada punto de medición y una plantilla en Excel con los campos del instructivo y el vencimiento a 12 meses.",
+    datePublished: "2026-12-22",
+    dateModified: "2026-12-22",
+    relatedSlugs: ["protocolo-medicion-iluminacion", "rgrl-relevamiento-general-de-riesgos-laborales", "software-seguridad-e-higiene-argentina"],
+  },
+  {
+    slug: "protocolo-medicion-iluminacion",
+    title: "Protocolo de medición de iluminación (Res. SRT 84/12): plantilla en Excel",
+    seoTitle: "Protocolo de iluminación Res. SRT 84/12: qué lleva y plantilla Excel",
+    description:
+      "Qué pide el protocolo de medición de iluminación de la Res. SRT 84/2012, cómo se verifica la uniformidad y una plantilla en Excel con los campos del instructivo y el cumplimiento de cada punto.",
+    datePublished: "2026-12-22",
+    dateModified: "2026-12-22",
+    relatedSlugs: ["protocolo-medicion-ruido", "rgrl-relevamiento-general-de-riesgos-laborales", "software-seguridad-e-higiene-argentina"],
+  },
+  {
+    slug: "calculadora-carga-de-fuego",
+    title: "Calculadora de carga de fuego (Decreto 351/79)",
+    seoTitle: "Calculadora de carga de fuego online (Decreto 351/79)",
+    description:
+      "Calculá la carga de fuego en kg/m² de madera equivalente y el potencial extintor mínimo de los matafuegos, con el método y las tablas del Anexo VII del Decreto 351/79.",
+    datePublished: "2026-12-22",
+    dateModified: "2026-12-22",
+    relatedSlugs: ["formato-inspeccion-de-extintores", "rgrl-relevamiento-general-de-riesgos-laborales", "software-seguridad-e-higiene-argentina"],
   },
   {
     slug: "software-seguridad-industrial-varias-plantas",
@@ -874,6 +925,7 @@ export const FOOTER_LINKS = {
   recursos: [
     { label: "Software de seguridad e higiene (Argentina)", href: "/software-seguridad-e-higiene-argentina" },
     { label: "RGRL", href: "/rgrl-relevamiento-general-de-riesgos-laborales" },
+    { label: "Calculadora de carga de fuego", href: "/calculadora-carga-de-fuego" },
     { label: "Mejores software de seguridad e higiene", href: "/mejores-software-seguridad-higiene-argentina" },
     { label: "Software SG-SST (Colombia)", href: "/software-sg-sst" },
     { label: "App de inspecciones con QR", href: "/app-inspecciones-seguridad-qr" },

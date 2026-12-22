@@ -28,6 +28,8 @@ const article = ARTICLES.find((a) => a.slug === SLUG)!;
  * - Res. SRT 299/11 arts. 1 a 3 y Disposición GP 2/2021 arts. 1 y 4: ya verificadas
  *   en el artículo del blog sobre la constancia de entrega de EPP.
  * - Res. SRT 51/97 y 35/98: ya verificadas el 02/12 para la página de construcción.
+ * - Res. SRT 84/12 y 85/12, arts. 1 y 2 (22/12, argentina.gob.ar): protocolos de
+ *   iluminación y ruido, validez de 12 meses.
  * No se afirma que SHIPSAFE "cumpla" ninguna norma: se dice qué registra.
  */
 const FAQS = [
@@ -113,6 +115,15 @@ export default function Page() {
             </td>
           </tr>
           <tr>
+            <td>Res. SRT 84/12 y 85/12</td>
+            <td>
+              Los protocolos para informar las mediciones de iluminación y de ruido. Los valores
+              medidos valen 12 meses. Ver los protocolos de{" "}
+              <Link href="/protocolo-medicion-iluminacion">iluminación</Link> y de{" "}
+              <Link href="/protocolo-medicion-ruido">ruido</Link>, con plantilla en Excel.
+            </td>
+          </tr>
+          <tr>
             <td>Res. SRT 463/09 (con la 529/09)</td>
             <td>
               El Relevamiento General de Riesgos Laborales (RGRL): se presenta al afiliarse a la
@@ -124,7 +135,8 @@ export default function Page() {
           <tr>
             <td>Res. SRT 51/97 y 35/98</td>
             <td>
-              En construcción, el aviso de obra y el programa de seguridad. Ver{" "}
+              En construcción, el aviso de obra y el programa de seguridad. Ver el{" "}
+              <Link href="/programa-de-seguridad-res-51-97">programa de seguridad</Link> y{" "}
               <Link href="/software-seguridad-higiene-construccion">construcción</Link>.
             </td>
           </tr>
