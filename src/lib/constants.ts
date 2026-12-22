@@ -642,6 +642,16 @@ export const ARTICLES = [
     relatedSlugs: ["software-seguridad-e-higiene-argentina", "registro-entrega-epp", "formato-inspeccion-de-extintores"],
   },
   {
+    slug: "calculadora-carga-de-fuego",
+    title: "Calculadora de carga de fuego (Decreto 351/79)",
+    seoTitle: "Calculadora de carga de fuego online (Decreto 351/79)",
+    description:
+      "Calculá la carga de fuego en kg/m² de madera equivalente y el potencial extintor mínimo de los matafuegos, con el método y las tablas del Anexo VII del Decreto 351/79.",
+    datePublished: "2026-12-22",
+    dateModified: "2026-12-22",
+    relatedSlugs: ["formato-inspeccion-de-extintores", "rgrl-relevamiento-general-de-riesgos-laborales", "software-seguridad-e-higiene-argentina"],
+  },
+  {
     slug: "software-seguridad-industrial-varias-plantas",
     title: "Software de seguridad industrial para empresas con varias plantas o sucursales",
     seoTitle: "Software de seguridad industrial para varias plantas o sucursales",
@@ -874,6 +884,7 @@ export const FOOTER_LINKS = {
   recursos: [
     { label: "Software de seguridad e higiene (Argentina)", href: "/software-seguridad-e-higiene-argentina" },
     { label: "RGRL", href: "/rgrl-relevamiento-general-de-riesgos-laborales" },
+    { label: "Calculadora de carga de fuego", href: "/calculadora-carga-de-fuego" },
     { label: "Mejores software de seguridad e higiene", href: "/mejores-software-seguridad-higiene-argentina" },
     { label: "Software SG-SST (Colombia)", href: "/software-sg-sst" },
     { label: "App de inspecciones con QR", href: "/app-inspecciones-seguridad-qr" },

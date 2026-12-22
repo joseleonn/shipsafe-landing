@@ -188,7 +188,8 @@ export default function Page() {
       </p>
       <ul>
         <li>
-          <Link href="/formato-inspeccion-de-extintores">Inspección de extintores</Link>.
+          <Link href="/formato-inspeccion-de-extintores">Inspección de extintores</Link> y la{" "}
+          <Link href="/calculadora-carga-de-fuego">calculadora de carga de fuego</Link>.
         </li>
         <li>
           <Link href="/registro-entrega-epp">Registro de entrega de EPP</Link> y la{" "}
