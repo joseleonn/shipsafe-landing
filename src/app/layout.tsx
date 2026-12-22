@@ -118,6 +118,9 @@ export const metadata: Metadata = {
       // Bing Webmaster Tools (16/11/2026). ChatGPT y Copilot buscan con Bing.
       // No sacarlo: Bing lo revisa para mantener la verificación.
       "msvalidate.01": "C412AC37F1C0351ECCBBD0D51000AB54",
+      // Pedido por José el 22/12/2026 para verificar el perfil de empresa.
+      // No sacarlo mientras la verificación siga activa.
+      "business-profile-verification": "007shaUm0C901jxQblrXMJSPNMv3cLjZGcs9BkVQ9LM",
     },
   },
 };

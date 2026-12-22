@@ -113,15 +113,20 @@ export default function Page() {
         </li>
         <li>
           <strong>Res. SRT 463/09</strong>: Relevamiento General de Riesgos
-          Laborales, a presentar ante la ART.
+          Laborales, a presentar ante la ART. Ver la{" "}
+          <Link href="/rgrl-relevamiento-general-de-riesgos-laborales">
+            guía del RGRL
+          </Link>
+          .
         </li>
         <li>
           <strong>Res. SRT 85/2012 y 84/2012</strong>: Protocolos obligatorios
           de medición de ruido y de iluminación en el ambiente laboral.
         </li>
         <li>
-          <strong>Res. SRT 905/15</strong>: Régimen de autoseguro y
-          requerimientos de documentación.
+          <strong>Res. SRT 905/15</strong>: Funciones que deben desarrollar los
+          Servicios de Higiene y Seguridad en el Trabajo y de Medicina del
+          Trabajo.
         </li>
       </ul>
 

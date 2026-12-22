@@ -547,8 +547,8 @@ export const ARTICLES = [
     description:
       "Todo lo que necesitás saber sobre la Ley 19.587 de Higiene y Seguridad en el Trabajo en Argentina. Requisitos, obligaciones y cómo cumplir con la normativa.",
     datePublished: "2026-04-13",
-    dateModified: "2026-04-13",
-    relatedSlugs: ["que-es-srt-argentina", "software-seguridad-higiene-vs-excel"],
+    dateModified: "2026-12-22",
+    relatedSlugs: ["rgrl-relevamiento-general-de-riesgos-laborales", "software-seguridad-e-higiene-argentina"],
   },
   {
     slug: "que-es-srt-argentina",
@@ -620,6 +620,26 @@ export const ARTICLES = [
     datePublished: "2026-06-10",
     dateModified: "2026-06-10",
     relatedSlugs: ["app-inspecciones-seguridad-qr", "gestion-desvios-seguridad-industrial"],
+  },
+  {
+    slug: "software-seguridad-e-higiene-argentina",
+    title: "Software de seguridad e higiene para empresas en Argentina",
+    seoTitle: "Software de seguridad e higiene en Argentina: inspecciones, EPP y RGRL",
+    description:
+      "Qué tiene que registrar un software de seguridad e higiene en Argentina: inspecciones, desvíos, constancia de EPP de la Res. SRT 299/11, permisos y la evidencia para el RGRL, en todas las sedes.",
+    datePublished: "2026-12-22",
+    dateModified: "2026-12-22",
+    relatedSlugs: ["rgrl-relevamiento-general-de-riesgos-laborales", "mejores-software-seguridad-higiene-argentina", "software-seguridad-industrial-varias-plantas"],
+  },
+  {
+    slug: "rgrl-relevamiento-general-de-riesgos-laborales",
+    title: "RGRL: qué es el Relevamiento General de Riesgos Laborales y cuándo se presenta",
+    seoTitle: "RGRL: qué es, cuándo se presenta y cómo prepararlo",
+    description:
+      "Relevamiento General de Riesgos Laborales (RGRL): qué dicen las Res. SRT 463/09, 529/09 y 25/2018, cuándo se presenta ante la ART, la fecha del 15 de abril y qué evidencia tener ordenada.",
+    datePublished: "2026-12-22",
+    dateModified: "2026-12-22",
+    relatedSlugs: ["software-seguridad-e-higiene-argentina", "registro-entrega-epp", "formato-inspeccion-de-extintores"],
   },
   {
     slug: "software-seguridad-industrial-varias-plantas",
@@ -852,6 +872,8 @@ export const FOOTER_LINKS = {
     { label: "FAQ", href: "/#faq" },
   ],
   recursos: [
+    { label: "Software de seguridad e higiene (Argentina)", href: "/software-seguridad-e-higiene-argentina" },
+    { label: "RGRL", href: "/rgrl-relevamiento-general-de-riesgos-laborales" },
     { label: "Mejores software de seguridad e higiene", href: "/mejores-software-seguridad-higiene-argentina" },
     { label: "Software SG-SST (Colombia)", href: "/software-sg-sst" },
     { label: "App de inspecciones con QR", href: "/app-inspecciones-seguridad-qr" },

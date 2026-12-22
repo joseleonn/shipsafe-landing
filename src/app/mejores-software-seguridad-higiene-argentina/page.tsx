@@ -75,6 +75,14 @@ export default function Page() {
         instalar nada, y si el precio tiene sentido para el tamaño de tu
         operación.
       </p>
+      <p>
+        Qué tiene que registrar un software según la normativa argentina
+        (constancia de EPP, RGRL, reglamentos por actividad) está en{" "}
+        <Link href="/software-seguridad-e-higiene-argentina">
+          software de seguridad e higiene en Argentina
+        </Link>
+        .
+      </p>
 
       <h2>Comparativa rápida</h2>
       <table>

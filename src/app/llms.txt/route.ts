@@ -16,7 +16,7 @@ import { listarPublicados } from "@/lib/blog";
  */
 export const revalidate = 3600; // literal obligatorio en Next; igual a REVALIDAR_BLOG de lib/blog
 
-const PAIS = /^software-(sst-peru|sg-sst|seguridad-industrial-mexico|seguridad-ocupacional-guatemala|seguridad-higiene-paraguay|prevencion-de-riesgos-chile|seguridad-salud-ocupacional-ecuador)$/;
+const PAIS = /^software-(seguridad-e-higiene-argentina|sst-peru|sg-sst|seguridad-industrial-mexico|seguridad-ocupacional-guatemala|seguridad-higiene-paraguay|prevencion-de-riesgos-chile|seguridad-salud-ocupacional-ecuador)$/;
 const RUBRO = /^software-seguridad-higiene-(construccion|industria-alimenticia|metalurgica)$/;
 
 export async function GET() {
