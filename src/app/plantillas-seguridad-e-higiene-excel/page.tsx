@@ -192,6 +192,13 @@ const GRUPOS: { titulo: string; items: Plantilla[] }[] = [
         articulo: { href: "/protocolo-medicion-iluminacion", label: "Qué pide la Res. 84/12" },
         archivos: [{ label: "Excel", href: "/recursos/protocolo-medicion-iluminacion-shipsafe.xlsx" }],
       },
+      {
+        nombre: "Programa de seguridad de obra (Res. SRT 51/97)",
+        para: "Datos de la obra con el control del aviso a la ART, nómina, etapas con riesgos y medidas, visitas de la ART y firmas.",
+        pais: "Argentina",
+        articulo: { href: "/programa-de-seguridad-res-51-97", label: "Qué pide la Res. 51/97" },
+        archivos: [{ label: "Excel", href: "/recursos/programa-de-seguridad-res-51-97-shipsafe.xlsx" }],
+      },
     ],
   },
 ];

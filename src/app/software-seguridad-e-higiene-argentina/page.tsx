@@ -135,7 +135,8 @@ export default function Page() {
           <tr>
             <td>Res. SRT 51/97 y 35/98</td>
             <td>
-              En construcción, el aviso de obra y el programa de seguridad. Ver{" "}
+              En construcción, el aviso de obra y el programa de seguridad. Ver el{" "}
+              <Link href="/programa-de-seguridad-res-51-97">programa de seguridad</Link> y{" "}
               <Link href="/software-seguridad-higiene-construccion">construcción</Link>.
             </td>
           </tr>

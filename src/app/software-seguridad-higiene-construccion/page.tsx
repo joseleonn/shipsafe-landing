@@ -104,7 +104,9 @@ export default function Page() {
         del empleador (art. 3) y lleva la nómina del personal, las etapas de la obra, los riesgos
         de cada etapa y las medidas para controlarlos (Anexo I). La Resolución SRT 35/98 agrega
         que el comitente coordina un Programa de Seguridad Único para toda la obra, que incluye
-        las tareas de los subcontratistas (art. 1).
+        las tareas de los subcontratistas (art. 1). Ver el{" "}
+        <Link href="/programa-de-seguridad-res-51-97">programa de seguridad de la Res. 51/97</Link>,
+        con plantilla en Excel.
       </p>
 
       <h3>México</h3>

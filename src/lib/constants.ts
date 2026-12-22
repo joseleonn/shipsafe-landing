@@ -642,6 +642,16 @@ export const ARTICLES = [
     relatedSlugs: ["software-seguridad-e-higiene-argentina", "registro-entrega-epp", "formato-inspeccion-de-extintores"],
   },
   {
+    slug: "programa-de-seguridad-res-51-97",
+    title: "Programa de seguridad de obra (Res. SRT 51/97): qué lleva y plantilla en Excel",
+    seoTitle: "Programa de seguridad Res. SRT 51/97: contenido, 35/98, 319/99 y plantilla",
+    description:
+      "Cuándo hace falta el programa de seguridad de la Res. SRT 51/97, qué lleva según el Anexo I, quién lo firma, el programa único de la 35/98 y las obras cortas de la 319/99. Con plantilla en Excel.",
+    datePublished: "2026-12-22",
+    dateModified: "2026-12-22",
+    relatedSlugs: ["software-seguridad-higiene-construccion", "rgrl-relevamiento-general-de-riesgos-laborales", "software-seguridad-e-higiene-argentina"],
+  },
+  {
     slug: "protocolo-medicion-ruido",
     title: "Protocolo de medición de ruido (Res. SRT 85/12): plantilla en Excel",
     seoTitle: "Protocolo de ruido Res. SRT 85/12: qué lleva y plantilla Excel",

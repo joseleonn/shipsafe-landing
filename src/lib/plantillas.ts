@@ -43,6 +43,7 @@ const NOMBRES: Record<string, string> = {
   "permiso-trabajo-en-caliente": "Permiso de trabajo en caliente",
   "protocolo-medicion-ruido": "Protocolo de medición de ruido (Res. SRT 85/12)",
   "protocolo-medicion-iluminacion": "Protocolo de medición de iluminación (Res. SRT 84/12)",
+  "programa-de-seguridad-res-51-97": "Programa de seguridad de obra (Res. SRT 51/97)",
 };
 
 export interface Plantilla {
