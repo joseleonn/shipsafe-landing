@@ -543,9 +543,10 @@ export const ARTICLES = [
   },
   {
     slug: "ley-19587-guia-completa",
-    title: "Ley 19.587: Guía Completa de Higiene y Seguridad en el Trabajo",
+    title: "Ley 19.587 de Higiene y Seguridad en el Trabajo: qué dice, artículo por artículo",
+    seoTitle: "Ley 19.587 de Higiene y Seguridad: resumen por artículo y decretos",
     description:
-      "Todo lo que necesitás saber sobre la Ley 19.587 de Higiene y Seguridad en el Trabajo en Argentina. Requisitos, obligaciones y cómo cumplir con la normativa.",
+      "Qué dice la Ley 19.587 de Higiene y Seguridad en el Trabajo: ámbito, objetivos, obligaciones del empleador (arts. 8 y 9) y del trabajador (art. 10), los decretos que la reglamentan y las resoluciones de la SRT que se usan todos los días.",
     datePublished: "2026-04-13",
     dateModified: "2026-12-22",
     relatedSlugs: ["rgrl-relevamiento-general-de-riesgos-laborales", "software-seguridad-e-higiene-argentina"],
