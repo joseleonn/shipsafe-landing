@@ -576,9 +576,9 @@ export const ARTICLES = [
     slug: "mejores-software-seguridad-higiene-argentina",
     title: "Mejores Software de Seguridad e Higiene en Argentina (2026)",
     description:
-      "Comparativa de 10 software de seguridad e higiene en Argentina: para quién sirve cada uno, precios y qué mirar antes de elegir.",
+      "Comparativa de software de seguridad e higiene en Argentina (SHIPSAFE, Previnnova, SE Higiene, Gestión SySO, SystemIdea, Genesis y más): para quién sirve cada uno, precios y qué mirar antes de elegir.",
     datePublished: "2026-06-10",
-    dateModified: "2026-08-06",
+    dateModified: "2026-12-22",
     relatedSlugs: ["software-seguridad-higiene-vs-excel", "software-sg-sst"],
   },
   {

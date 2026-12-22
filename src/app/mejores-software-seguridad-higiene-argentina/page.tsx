@@ -67,8 +67,8 @@ export default function Page() {
       <p>
         <strong>Respuesta corta:</strong> las opciones más usadas en Argentina
         para gestionar seguridad e higiene laboral son SHIPSAFE, Previnnova,
-        GuardianSST, Persat, ZYGHT y Genesis Broker en el mercado local y
-        regional, y VelocityEHS, Vector EHS, Alcumus eCompliance y SGO Suite
+        SE Higiene, Gestión SySO, SystemIdea SeH, GuardianSST, Persat, ZYGHT y
+        Genesis Broker en el mercado local y regional, y VelocityEHS, Vector EHS, Alcumus eCompliance y SGO Suite
         entre las suites internacionales. La diferencia principal no está en la
         cantidad de funciones sino en tres cosas: si está adaptado a la
         normativa argentina, si el operario lo puede usar desde el celular sin
@@ -100,7 +100,7 @@ export default function Page() {
               <strong>SHIPSAFE</strong>
             </td>
             <td>Argentina</td>
-            <td>PyMEs y consultores que quieren inspecciones con QR</td>
+            <td>Empresas con varias sedes que necesitan el registro en campo con QR</td>
             <td>Sí, desde $90.000/mes</td>
           </tr>
           <tr>
@@ -109,6 +109,30 @@ export default function Page() {
             </td>
             <td>Argentina</td>
             <td>Empresas con foco en evidencias y auditorías de ART</td>
+            <td>No, a presupuesto</td>
+          </tr>
+          <tr>
+            <td>
+              <strong>SE Higiene</strong>
+            </td>
+            <td>Argentina</td>
+            <td>Empresas que llevan protocolos de medición, incidentes y legajo</td>
+            <td>No, a presupuesto</td>
+          </tr>
+          <tr>
+            <td>
+              <strong>Gestión SySO</strong>
+            </td>
+            <td>Argentina</td>
+            <td>Profesionales y consultoras que trabajan con protocolos SRT</td>
+            <td>Publica planes en pesos</td>
+          </tr>
+          <tr>
+            <td>
+              <strong>SystemIdea SeH</strong>
+            </td>
+            <td>Argentina</td>
+            <td>Consultoras con clientes en industria, agro y construcción</td>
             <td>No, a presupuesto</td>
           </tr>
           <tr>
@@ -178,7 +202,7 @@ export default function Page() {
         </tbody>
       </table>
 
-      <h2>Los 10 software en detalle</h2>
+      <h2>Los software en detalle</h2>
 
       <h3>1. SHIPSAFE</h3>
       <p>
@@ -219,7 +243,49 @@ export default function Page() {
         presupuesto según rubro, dotación y cantidad de sedes.
       </p>
 
-      <h3>3. GuardianSST</h3>
+      <h3>3. SE Higiene</h3>
+      <p>
+        Software en línea de Vignolo &amp; Asociados, de Rosario. Se organiza en
+        tres módulos que trabajan juntos (formularios de control, incidentes y
+        legajo del personal con capacitaciones y entrega de EPP) y suma
+        contingencias e incendio, contratistas, registros de ART, análisis de
+        accidentes y mediciones técnicas. En su web nombra los protocolos de la
+        SRT de iluminación, ruido, puesta a tierra y ergonomía.
+      </p>
+      <p>
+        <strong>A tener en cuenta:</strong> no publica precios; se coordina una
+        demostración.
+      </p>
+
+      <h3>4. Gestión SySO</h3>
+      <p>
+        Desarrollado por una consultora argentina de Avellaneda, para
+        profesionales, técnicos y consultoras de seguridad e higiene. Funciona
+        como aplicación web instalable en Android, iOS y PC, con firma en
+        pantalla. Cubre los protocolos de la SRT, carga de fuego, control de
+        extintores, entrega de EPP de la Res. 299/11, matriz IPER, programas
+        anuales y legajo técnico con QR.
+      </p>
+      <p>
+        <strong>A tener en cuenta:</strong> está pensado sobre todo para el
+        profesional que atiende clientes. Publica sus planes en pesos en su web.
+      </p>
+
+      <h3>5. SystemIdea SeH</h3>
+      <p>
+        Plataforma en la nube de SystemIdea, de General Pico, La Pampa, pensada
+        para consultoras de seguridad e higiene que atienden clientes en
+        industria, agro y construcción. Lista más de veinte módulos: clientes y
+        establecimientos, nómina, capacitaciones, entregas de EPP, planillas de
+        control, evaluaciones de riesgo, incidentes, informes mensuales y plan
+        de evacuación.
+      </p>
+      <p>
+        <strong>A tener en cuenta:</strong> no publica precios; se pide una
+        demo.
+      </p>
+
+      <h3>6. GuardianSST</h3>
       <p>
         Producto argentino enfocado en la gestión documental de seguridad y
         salud en el trabajo: capacitaciones, entrega de EPP, documentos legales,
@@ -232,7 +298,7 @@ export default function Page() {
         el registro en campo, y tampoco publica precios.
       </p>
 
-      <h3>4. Persat</h3>
+      <h3>7. Persat</h3>
       <p>
         Solución regional orientada a equipos de trabajo en campo. Además del
         módulo para inspectores de seguridad e higiene, trae control de
@@ -247,7 +313,7 @@ export default function Page() {
         seguridad e higiene.
       </p>
 
-      <h3>5. ZYGHT</h3>
+      <h3>8. ZYGHT</h3>
       <p>
         Plataforma de origen chileno con presencia en varios países de la
         región. Cubre gestión de riesgos, controles operacionales, incidentes y
@@ -260,7 +326,7 @@ export default function Page() {
         de fábrica.
       </p>
 
-      <h3>6. Genesis Broker</h3>
+      <h3>9. Genesis Broker</h3>
       <p>
         Argentino, para profesionales independientes, consultoras y
         organizaciones, tanto con un establecimiento como con varios. Permite
@@ -275,7 +341,7 @@ export default function Page() {
         consultados en noviembre de 2026).
       </p>
 
-      <h3>7. SGO Suite</h3>
+      <h3>10. SGO Suite</h3>
       <p>
         Software en la nube para administrar sistemas de gestión certificables:
         ISO 9001 de calidad, ISO 14001 de ambiente e ISO 45001 de seguridad y
@@ -289,7 +355,7 @@ export default function Page() {
         para el operario.
       </p>
 
-      <h3>8. VelocityEHS</h3>
+      <h3>11. VelocityEHS</h3>
       <p>
         Suite internacional de EHS y sustentabilidad, en la nube, con módulos de
         seguridad, higiene industrial, ergonomía, químicos y reporte ESG. Está
@@ -302,7 +368,7 @@ export default function Page() {
         argentinas, y la normativa local no es su prioridad.
       </p>
 
-      <h3>9. Vector EHS</h3>
+      <h3>12. Vector EHS</h3>
       <p>
         Herramienta web muy configurable para registrar, rastrear y analizar
         tendencias de datos de seguridad. Su ventaja es que se adapta a procesos
@@ -314,7 +380,7 @@ export default function Page() {
         sola.
       </p>
 
-      <h3>10. Alcumus eCompliance</h3>
+      <h3>13. Alcumus eCompliance</h3>
       <p>
         Plataforma internacional con foco explícito en la participación del
         trabajador: busca conectar al operario en el campo con la oficina
@@ -324,6 +390,12 @@ export default function Page() {
       <p>
         <strong>A tener en cuenta:</strong> sin adaptación a la normativa
         argentina ni interfaz pensada para el mercado local.
+      </p>
+      <p>
+        Vinser, una consultora argentina, anunció un software de seguridad,
+        higiene y ergonomía con consultas de normativa en lenguaje natural. Al
+        22 de diciembre de 2026 figura en su web como próximo lanzamiento, así
+        que no entra en la comparativa todavía.
       </p>
 
       <h2>Los 7 criterios para comparar</h2>
@@ -376,9 +448,23 @@ export default function Page() {
       <ul>
         <li>
           <strong>Sos consultor o técnico con varias empresas-cliente</strong>:
-          mirá SHIPSAFE en su línea Profesional o Genesis Broker. Lo que importa
+          mirá Gestión SySO, SystemIdea SeH, Genesis Broker o SHIPSAFE en su
+          línea Profesional. Lo que importa
           es la separación de datos entre clientes. Ver el{" "}
           <Link href="/consultores">programa para consultores</Link>.
+        </li>
+        <li>
+          <strong>Sos una empresa con varias plantas, sucursales u obras</strong>:
+          lo que pesa es que la misma inspección se haga igual en todas y que lo
+          que se releva llegue sin pasarlo a mano. Ver{" "}
+          <Link href="/software-seguridad-industrial-varias-plantas">
+            software para varias plantas o sucursales
+          </Link>
+          .
+        </li>
+        <li>
+          <strong>Tu prioridad son los protocolos de medición de la SRT</strong>:
+          SE Higiene y Gestión SySO los nombran como módulos propios.
         </li>
         <li>
           <strong>Sos una PyME que hoy vive en Excel y papel</strong>: SHIPSAFE
