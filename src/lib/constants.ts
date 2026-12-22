@@ -635,9 +635,9 @@ export const ARTICLES = [
   {
     slug: "rgrl-relevamiento-general-de-riesgos-laborales",
     title: "RGRL: qué es el Relevamiento General de Riesgos Laborales y cuándo se presenta",
-    seoTitle: "RGRL: qué es, cuándo se presenta y cómo prepararlo",
+    seoTitle: "RGRL: qué es, cuándo se presenta y plantilla Excel de 161 ítems",
     description:
-      "Relevamiento General de Riesgos Laborales (RGRL): qué dicen las Res. SRT 463/09, 529/09 y 25/2018, cuándo se presenta ante la ART, la fecha del 15 de abril y qué evidencia tener ordenada.",
+      "Relevamiento General de Riesgos Laborales (RGRL): qué dicen las Res. SRT 463/09, 529/09 y 25/2018, cuándo se presenta ante la ART y plantilla en Excel con los 161 ítems del Dec. 351/79 por sección.",
     datePublished: "2026-12-22",
     dateModified: "2026-12-22",
     relatedSlugs: ["software-seguridad-e-higiene-argentina", "registro-entrega-epp", "formato-inspeccion-de-extintores"],

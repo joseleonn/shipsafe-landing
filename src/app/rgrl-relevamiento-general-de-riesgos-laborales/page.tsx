@@ -31,10 +31,19 @@ const article = ARTICLES.find((a) => a.slug === SLUG)!;
  *   anual en los registros de difenilos policlorados y de accidentes industriales
  *   mayores. Ese dato se atribuye al instructivo, no a una norma leída.
  * - Formulario de construcción (Anexo I de la 463/09, Dec. 911/96): versión propia.
+ * - Plantilla (22/12/2026): los 161 ítems en 34 secciones, con su norma, que
+ *   exportó José de SHIPSAFE (RGRL_items_SHIPSAFE.xlsx). Son los del formulario de
+ *   actividades del Dec. 351/79; no se afirma que el texto sea idéntico al de cada
+ *   ART, y la página pide confirmar el formulario con la ART.
  * No se dice que el RGRL vence el 15 de abril: no surge de las normas leídas.
  * El recargo del 50 % del art. 20 no se menciona porque tuvo suspensiones.
  */
 const FAQS = [
+  {
+    question: "¿Hay una plantilla del RGRL en Excel?",
+    answer:
+      "Sí. La plantilla de SHIPSAFE trae los 161 ítems de las actividades alcanzadas por el Decreto 351/79, en 34 secciones y con su norma, para responder Cumple, No cumple o No aplica por establecimiento, con fecha de regularización y responsable en lo que no se cumple. Sirve para hacer el relevamiento antes de cargarlo en el sistema de la ART, que es donde se presenta.",
+  },
   {
     question: "¿Qué es el RGRL?",
     answer:
@@ -79,14 +88,15 @@ export const metadata: Metadata = {
 
 export default function Page() {
   return (
-    <ArticleLayout slug={SLUG} eyebrow="Argentina" faqs={FAQS}>
+    <ArticleLayout slug={SLUG} eyebrow="Argentina" faqs={FAQS} plantilla>
       <p>
         El RGRL (Relevamiento General de Riesgos Laborales) es la declaración que el empleador le
         presenta a su ART sobre cuánto cumple, en cada establecimiento, la normativa de higiene y
         seguridad. Se presenta al afiliarse y antes de cada renovación del contrato con la ART,
         junto con un plan para regularizar lo que no se cumple. Abajo está qué dicen las
         resoluciones de la SRT, cómo se presenta hoy y qué conviene tener ordenado antes de
-        completarlo.
+        completarlo. También hay una <a href="/recursos/rgrl-relevamiento-general-de-riesgos-laborales-shipsafe.xlsx">plantilla en Excel con los 161 ítems</a>{" "}
+        para relevar cada establecimiento antes de cargarlo.
       </p>
 
       <h2>Qué dicen las normas</h2>
@@ -174,6 +184,202 @@ export default function Page() {
         </li>
       </ol>
 
+      <h2>Plantilla en Excel con los 161 ítems</h2>
+      <p>
+        La <a href="/recursos/rgrl-relevamiento-general-de-riesgos-laborales-shipsafe.xlsx">plantilla del RGRL</a> trae los 161 ítems que usa SHIPSAFE para las
+        actividades alcanzadas por el Decreto 351/79, ordenados en 34 secciones y con la norma que
+        respalda cada uno. Cada ítem se responde con Cumple, No cumple o No aplica. Los que no se
+        cumplen llevan fecha de regularización y responsable, y la planilla marca los que no tienen
+        fecha o ya vencieron. Una hoja de resumen calcula el porcentaje de cumplimiento por sección.
+      </p>
+      <p>
+        Sirve para hacer el relevamiento en cada sede antes de cargarlo en el sistema de la ART, que
+        es donde se presenta. Construcción tiene su propio formulario (Decreto 911/96) y no está
+        incluido. Antes de cargarlo, conviene confirmar con la ART qué formulario corresponde a la
+        actividad.
+      </p>
+      <table>
+        <thead>
+          <tr>
+            <th>Sección</th>
+            <th>Ítems</th>
+            <th>N.°</th>
+          </tr>
+        </thead>
+        <tbody>
+          <tr>
+            <td>Servicio de Higiene y Seguridad</td>
+            <td>3</td>
+            <td>1 a 3</td>
+          </tr>
+          <tr>
+            <td>Servicio de Medicina del Trabajo</td>
+            <td>3</td>
+            <td>4 a 6</td>
+          </tr>
+          <tr>
+            <td>Herramientas</td>
+            <td>6</td>
+            <td>7 a 12</td>
+          </tr>
+          <tr>
+            <td>Máquinas y Equipos</td>
+            <td>5</td>
+            <td>13 a 17</td>
+          </tr>
+          <tr>
+            <td>Espacios de Trabajo</td>
+            <td>3</td>
+            <td>18 a 20</td>
+          </tr>
+          <tr>
+            <td>Ergonomía</td>
+            <td>3</td>
+            <td>21 a 23</td>
+          </tr>
+          <tr>
+            <td>Protección Contra Incendios</td>
+            <td>11</td>
+            <td>24 a 34</td>
+          </tr>
+          <tr>
+            <td>Almacenaje</td>
+            <td>3</td>
+            <td>35 a 37</td>
+          </tr>
+          <tr>
+            <td>Almacenaje de Sustancias Peligrosas</td>
+            <td>6</td>
+            <td>38 a 43</td>
+          </tr>
+          <tr>
+            <td>Sustancias Peligrosas</td>
+            <td>8</td>
+            <td>44 a 51</td>
+          </tr>
+          <tr>
+            <td>Riesgo Eléctrico</td>
+            <td>12</td>
+            <td>52 a 63</td>
+          </tr>
+          <tr>
+            <td>Aparatos Sometidos a Presión</td>
+            <td>7</td>
+            <td>64 a 70</td>
+          </tr>
+          <tr>
+            <td>Equipos de Protección Personal</td>
+            <td>4</td>
+            <td>71 a 74</td>
+          </tr>
+          <tr>
+            <td>Iluminación y Color</td>
+            <td>7</td>
+            <td>75 a 81</td>
+          </tr>
+          <tr>
+            <td>Condiciones Higrotérmicas</td>
+            <td>5</td>
+            <td>82 a 86</td>
+          </tr>
+          <tr>
+            <td>Radiaciones Ionizantes</td>
+            <td>4</td>
+            <td>87 a 90</td>
+          </tr>
+          <tr>
+            <td>Láseres</td>
+            <td>2</td>
+            <td>91 a 92</td>
+          </tr>
+          <tr>
+            <td>Radiaciones No Ionizantes</td>
+            <td>8</td>
+            <td>93 a 100</td>
+          </tr>
+          <tr>
+            <td>Provisión de Agua</td>
+            <td>3</td>
+            <td>101 a 103</td>
+          </tr>
+          <tr>
+            <td>Desagües Industriales</td>
+            <td>4</td>
+            <td>104 a 107</td>
+          </tr>
+          <tr>
+            <td>Baños, Vestuarios y Comedores</td>
+            <td>5</td>
+            <td>108 a 112</td>
+          </tr>
+          <tr>
+            <td>Aparatos para Izar</td>
+            <td>9</td>
+            <td>113 a 121</td>
+          </tr>
+          <tr>
+            <td>Capacitación</td>
+            <td>3</td>
+            <td>122 a 124</td>
+          </tr>
+          <tr>
+            <td>Primeros Auxilios</td>
+            <td>1</td>
+            <td>125</td>
+          </tr>
+          <tr>
+            <td>Vehículos</td>
+            <td>9</td>
+            <td>126 a 134</td>
+          </tr>
+          <tr>
+            <td>Contaminación Ambiental</td>
+            <td>2</td>
+            <td>135 a 136</td>
+          </tr>
+          <tr>
+            <td>Ruidos</td>
+            <td>2</td>
+            <td>137 a 138</td>
+          </tr>
+          <tr>
+            <td>Ultrasonidos e Infrasonidos</td>
+            <td>2</td>
+            <td>139 a 140</td>
+          </tr>
+          <tr>
+            <td>Vibraciones</td>
+            <td>2</td>
+            <td>141 a 142</td>
+          </tr>
+          <tr>
+            <td>Utilización de Gases</td>
+            <td>4</td>
+            <td>143 a 146</td>
+          </tr>
+          <tr>
+            <td>Soldadura</td>
+            <td>3</td>
+            <td>147 a 149</td>
+          </tr>
+          <tr>
+            <td>Escaleras</td>
+            <td>2</td>
+            <td>150 a 151</td>
+          </tr>
+          <tr>
+            <td>Mantenimiento Preventivo</td>
+            <td>7</td>
+            <td>152 a 158</td>
+          </tr>
+          <tr>
+            <td>Registros</td>
+            <td>3</td>
+            <td>159 a 161</td>
+          </tr>
+        </tbody>
+      </table>
+
       <h2>Qué conviene tener ordenado antes</h2>
       <p>
         El RGRL es una declaración. Lo que la respalda es la evidencia del día a día: que las
@@ -224,9 +430,10 @@ export default function Page() {
 
       <h2>Dónde entra SHIPSAFE</h2>
       <p>
-        SHIPSAFE no completa el RGRL: eso lo hace el servicio de higiene y seguridad en el sistema
-        de la ART. Lo que hace es que la evidencia ya esté registrada por establecimiento cuando
-        hay que responderlo y cuando la ART viene a verificar: inspecciones con QR, desvíos con
+        En SHIPSAFE el RGRL se completa por establecimiento con los mismos 161 ítems, y queda un
+        informe con el resultado de cada sección. La presentación se sigue haciendo en el sistema de
+        la ART. Además, la evidencia que respalda las respuestas ya está registrada por
+        establecimiento cuando la ART viene a verificar: inspecciones con QR, desvíos con
         responsable y fecha hasta el cierre, entregas de EPP firmadas y capacitaciones. Ver{" "}
         <Link href="/software-seguridad-e-higiene-argentina">
           software de seguridad e higiene en Argentina

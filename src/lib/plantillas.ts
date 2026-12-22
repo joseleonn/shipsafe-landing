@@ -41,6 +41,7 @@ const NOMBRES: Record<string, string> = {
   "inspeccion-extintores": "Inspección de extintores",
   "reporte-actos-condiciones-inseguras": "Reporte de actos y condiciones inseguras",
   "permiso-trabajo-en-caliente": "Permiso de trabajo en caliente",
+  "rgrl-relevamiento-general-de-riesgos-laborales": "RGRL: relevamiento de 161 ítems (Argentina)",
   "protocolo-medicion-ruido": "Protocolo de medición de ruido (Res. SRT 85/12)",
   "protocolo-medicion-iluminacion": "Protocolo de medición de iluminación (Res. SRT 84/12)",
   "programa-de-seguridad-res-51-97": "Programa de seguridad de obra (Res. SRT 51/97)",

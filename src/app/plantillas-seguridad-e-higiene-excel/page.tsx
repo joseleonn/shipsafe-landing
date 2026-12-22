@@ -179,6 +179,13 @@ const GRUPOS: { titulo: string; items: Plantilla[] }[] = [
         archivos: [{ label: "Excel", href: "/recursos/estandares-minimos-0312-shipsafe.xlsx" }],
       },
       {
+        nombre: "RGRL: relevamiento de 161 ítems",
+        para: "Los 161 ítems en 34 secciones con su norma, para responder por establecimiento, con el plan de regularización y el cumplimiento por sección calculado.",
+        pais: "Argentina",
+        articulo: { href: "/rgrl-relevamiento-general-de-riesgos-laborales", label: "Qué es el RGRL" },
+        archivos: [{ label: "Excel", href: "/recursos/rgrl-relevamiento-general-de-riesgos-laborales-shipsafe.xlsx" }],
+      },
+      {
         nombre: "Protocolo de medición de ruido (Res. SRT 85/12)",
         para: "Los campos del instructivo en hojas: datos de la medición, puntos con LAeq y dosis, conclusiones y vencimiento a 12 meses.",
         pais: "Argentina",
