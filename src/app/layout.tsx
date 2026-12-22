@@ -83,7 +83,7 @@ export const metadata: Metadata = {
     type: "website",
     images: [
       {
-        url: "/og-image.png",
+        url: "/og-shipsafe.png",
         width: 1200,
         height: 630,
         alt: "SHIPSAFE, software de gestión SST (seguridad e higiene laboral)",
@@ -94,7 +94,7 @@ export const metadata: Metadata = {
     card: "summary_large_image",
     title: SITE.title,
     description: SITE.description,
-    images: ["/og-image.png"],
+    images: ["/og-shipsafe.png"],
   },
   icons: {
     icon: "/icon-192.png",

@@ -58,7 +58,7 @@ export const esCodigoPais = (v: string | null | undefined): v is CodigoPais =>
 
 export interface AjusteSeo {
   pais?: PaisBlog;
-  /** Imagen para compartir (og:image), ruta dentro de /public. Sin esto se usa /og-image.png. */
+  /** Imagen para compartir (og:image), ruta dentro de /public. Sin esto se usa /og-shipsafe.png. */
   imagen?: { url: string; width: number; height: number };
   tituloSeo?: string;
   /** meta description para Google, si conviene distinta de la bajada del artículo. */

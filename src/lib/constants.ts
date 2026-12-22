@@ -525,7 +525,7 @@ export const FAQS = [
  * repite acá, LinkedIn y WhatsApp muestran el link sin foto.
  */
 export const OG_IMAGE = {
-  url: "/og-image.png",
+  url: "/og-shipsafe.png",
   width: 1200,
   height: 630,
   alt: "SHIPSAFE, software de gestión SST (seguridad e higiene laboral)",
