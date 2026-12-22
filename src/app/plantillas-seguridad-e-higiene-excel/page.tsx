@@ -178,6 +178,20 @@ const GRUPOS: { titulo: string; items: Plantilla[] }[] = [
         articulo: { href: "/blog/estandares-minimos-sg-sst-resolucion-0312", label: "Qué pide la Resolución 0312" },
         archivos: [{ label: "Excel", href: "/recursos/estandares-minimos-0312-shipsafe.xlsx" }],
       },
+      {
+        nombre: "Protocolo de medición de ruido (Res. SRT 85/12)",
+        para: "Los campos del instructivo en hojas: datos de la medición, puntos con LAeq y dosis, conclusiones y vencimiento a 12 meses.",
+        pais: "Argentina",
+        articulo: { href: "/protocolo-medicion-ruido", label: "Qué pide la Res. 85/12" },
+        archivos: [{ label: "Excel", href: "/recursos/protocolo-medicion-ruido-shipsafe.xlsx" }],
+      },
+      {
+        nombre: "Protocolo de medición de iluminación (Res. SRT 84/12)",
+        para: "Los campos del instructivo en hojas, con la uniformidad y el cumplimiento de cada punto calculados.",
+        pais: "Argentina",
+        articulo: { href: "/protocolo-medicion-iluminacion", label: "Qué pide la Res. 84/12" },
+        archivos: [{ label: "Excel", href: "/recursos/protocolo-medicion-iluminacion-shipsafe.xlsx" }],
+      },
     ],
   },
 ];

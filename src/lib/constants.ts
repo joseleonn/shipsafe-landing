@@ -642,6 +642,26 @@ export const ARTICLES = [
     relatedSlugs: ["software-seguridad-e-higiene-argentina", "registro-entrega-epp", "formato-inspeccion-de-extintores"],
   },
   {
+    slug: "protocolo-medicion-ruido",
+    title: "Protocolo de medición de ruido (Res. SRT 85/12): plantilla en Excel",
+    seoTitle: "Protocolo de ruido Res. SRT 85/12: qué lleva y plantilla Excel",
+    description:
+      "Qué pide el protocolo de medición de ruido de la Res. SRT 85/2012, qué datos lleva cada punto de medición y una plantilla en Excel con los campos del instructivo y el vencimiento a 12 meses.",
+    datePublished: "2026-12-22",
+    dateModified: "2026-12-22",
+    relatedSlugs: ["protocolo-medicion-iluminacion", "rgrl-relevamiento-general-de-riesgos-laborales", "software-seguridad-e-higiene-argentina"],
+  },
+  {
+    slug: "protocolo-medicion-iluminacion",
+    title: "Protocolo de medición de iluminación (Res. SRT 84/12): plantilla en Excel",
+    seoTitle: "Protocolo de iluminación Res. SRT 84/12: qué lleva y plantilla Excel",
+    description:
+      "Qué pide el protocolo de medición de iluminación de la Res. SRT 84/2012, cómo se verifica la uniformidad y una plantilla en Excel con los campos del instructivo y el cumplimiento de cada punto.",
+    datePublished: "2026-12-22",
+    dateModified: "2026-12-22",
+    relatedSlugs: ["protocolo-medicion-ruido", "rgrl-relevamiento-general-de-riesgos-laborales", "software-seguridad-e-higiene-argentina"],
+  },
+  {
     slug: "calculadora-carga-de-fuego",
     title: "Calculadora de carga de fuego (Decreto 351/79)",
     seoTitle: "Calculadora de carga de fuego online (Decreto 351/79)",

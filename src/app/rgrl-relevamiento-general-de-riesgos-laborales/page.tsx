@@ -205,6 +205,11 @@ export default function Page() {
           , para lo que se detecta en las recorridas.
         </li>
         <li>
+          Protocolos de medición de{" "}
+          <Link href="/protocolo-medicion-ruido">ruido</Link> e{" "}
+          <Link href="/protocolo-medicion-iluminacion">iluminación</Link>, que valen 12 meses.
+        </li>
+        <li>
           <Link href="/indicadores-de-sst-excel">Indicadores de SST</Link> y la{" "}
           <Link href="/calculadora-indices-accidentabilidad">
             calculadora de índices de accidentabilidad

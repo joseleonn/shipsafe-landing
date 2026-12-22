@@ -28,6 +28,8 @@ const article = ARTICLES.find((a) => a.slug === SLUG)!;
  * - Res. SRT 299/11 arts. 1 a 3 y Disposición GP 2/2021 arts. 1 y 4: ya verificadas
  *   en el artículo del blog sobre la constancia de entrega de EPP.
  * - Res. SRT 51/97 y 35/98: ya verificadas el 02/12 para la página de construcción.
+ * - Res. SRT 84/12 y 85/12, arts. 1 y 2 (22/12, argentina.gob.ar): protocolos de
+ *   iluminación y ruido, validez de 12 meses.
  * No se afirma que SHIPSAFE "cumpla" ninguna norma: se dice qué registra.
  */
 const FAQS = [
@@ -110,6 +112,15 @@ export default function Page() {
               La Disposición GP 2/2021 permite llevarla con aplicaciones de software. Ver la{" "}
               <Link href="/blog/constancia-entrega-epp-res-srt-299-11">guía de la constancia</Link>{" "}
               y el <Link href="/registro-entrega-epp">registro de entrega de EPP</Link>.
+            </td>
+          </tr>
+          <tr>
+            <td>Res. SRT 84/12 y 85/12</td>
+            <td>
+              Los protocolos para informar las mediciones de iluminación y de ruido. Los valores
+              medidos valen 12 meses. Ver los protocolos de{" "}
+              <Link href="/protocolo-medicion-iluminacion">iluminación</Link> y de{" "}
+              <Link href="/protocolo-medicion-ruido">ruido</Link>, con plantilla en Excel.
             </td>
           </tr>
           <tr>
