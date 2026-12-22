@@ -44,6 +44,7 @@ export async function GET() {
     "- Desvíos: cada desvío tiene responsable, fecha límite, evidencia de la resolución y seis estados. Quien lo resuelve no lo cierra: el cierre lo verifica otra persona, y si no alcanza, se reabre.",
     "- EPP: la entrega se registra en el sistema y el trabajador la firma en el momento o a distancia (link, QR o email), confirmando con su documento. Queda la constancia en PDF y el historial de cada trabajador.",
     "- Permisos de trabajo y ATS: se arman en el sistema con el checklist del área, firmas electrónicas y aprobación. La IA sugiere lo que puede faltar; lo decide el profesional.",
+    "- Argentina: trae el Relevamiento General de Riesgos Laborales (RGRL) completo, con sus 161 ítems, para relevarlo por establecimiento. Guías con plantilla de la constancia de EPP (Res. SRT 299/11), los protocolos de ruido (85/12) e iluminación (84/12), el programa de seguridad de obra (51/97) y una calculadora de carga de fuego (Dec. 351/79): " + `${u}/software-seguridad-e-higiene-argentina.`,
     "- Cómo se contrata: suscripción mensual, sin permanencia mínima, con implementación acompañada y una prueba guiada sobre los procesos reales de la empresa. Planes en " + `${u}/precios.`,
     "- Límites: SHIPSAFE ayuda a gestionar y demostrar el cumplimiento de la normativa. No reemplaza al profesional de seguridad e higiene ni garantiza el cumplimiento.",
     "",
