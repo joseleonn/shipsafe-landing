@@ -304,12 +304,12 @@ export const PRICING = {
   teaser: {
     title: "¿Cuánto sale?",
     body:
-      "Depende de cómo sea tu operación: cuántos establecimientos tenés, cuántos equipos querés controlar y cuánta gente lo va a usar. Contanos eso en la demo y te pasamos el número el mismo día, sin vueltas.",
+      "Depende de dos cosas: cuántas sucursales tenés y cuántos supervisores o técnicos de HSE lo van a usar. Los operarios no se cobran. Contanos eso en la demo y te pasamos el número el mismo día, sin vueltas.",
     note:
       "Es mensual y te podés dar de baja cuando quieras. Si pagás por año, tenés entre 15% y 20% de descuento.",
   },
   disclaimer:
-    "Precios orientativos en pesos argentinos, según equipos a controlar y usuarios activos. El equivalente en dólares es de referencia, al tipo de cambio del día. Pagando anual obtenés entre 15% y 20% de descuento. Te pasamos la propuesta concreta el mismo día de la demo.",
+    "Precios orientativos en pesos argentinos, según cantidad de sucursales y de usuarios de HSE (supervisores y técnicos). Los operarios no se cobran. El equivalente en dólares es de referencia, al tipo de cambio del día. Pagando anual obtenés entre 15% y 20% de descuento. Te pasamos la propuesta concreta el mismo día de la demo.",
   tiers: [
     {
       id: "profesional",
@@ -335,10 +335,11 @@ export const PRICING = {
       target:
         "Para empresas de industria, energía, logística y servicios",
       price: "Desde $400.000",
-      priceDetail: "por mes, según equipos y usuarios + setup inicial único",
+      priceDetail: "por mes, según sucursales y usuarios de HSE + setup inicial único",
       features: [
         "Acceso de gerencia y resumen mensual automático por mail",
-        "Hasta 60 operarios y 3 técnicos supervisores",
+        "5 sucursales y 3 usuarios de HSE (supervisores o técnicos)",
+        "Operarios sin límite: entran con su documento, sin usuario ni mail",
         "Desvíos con fotos y línea de tiempo hasta el cierre",
         "Reporte mensual con el progreso de tu gestión",
         "Onboarding asistido y soporte por WhatsApp",
@@ -351,7 +352,7 @@ export const PRICING = {
       id: "enterprise",
       name: "Enterprise",
       target:
-        "Para empresas grandes y holdings: miles de equipos, múltiples establecimientos, requisitos corporativos",
+        "Para empresas grandes y holdings: muchas sucursales, equipos de HSE más grandes, requisitos corporativos",
       price: "A medida",
       priceDetail: "propuesta tras una reunión de descubrimiento",
       features: [
@@ -370,9 +371,14 @@ export const PRICING = {
 
 export const PRICING_FAQS = [
   {
+    question: "¿Se cobra por operario?",
+    answer:
+      "No. Los operarios no se cuentan ni se cobran, sean 20 o 500: escanean el QR o firman con su documento, sin usuario ni mail. Se cobra por sucursal y por usuario de HSE.",
+  },
+  {
     question: "¿Qué define el precio final?",
     answer:
-      "Dos variables: la cantidad de equipos a controlar (matafuegos, tableros, luces de emergencia, máquinas) y la cantidad de usuarios activos. También influyen los establecimientos y features premium como integraciones o white-label. Con esos datos te pasamos una propuesta concreta el mismo día de la demo.",
+      "Dos variables: la cantidad de sucursales (plantas, bases, obras o establecimientos) y la cantidad de usuarios de HSE, que son los supervisores y técnicos de seguridad e higiene. En Enterprise se suman los requisitos corporativos, como integraciones o white-label. Con esos datos te pasamos una propuesta concreta el mismo día de la demo.",
   },
   {
     question: "¿Puedo probarlo antes de contratar?",

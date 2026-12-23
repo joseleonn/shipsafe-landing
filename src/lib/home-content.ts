@@ -392,7 +392,7 @@ export const TIERS = [
     from: "Desde",
     price: "$400.000",
     unit: "/ mes",
-    who: "Industria, energía, logística y servicios. Hasta 60 operarios y 3 supervisores, más un setup inicial único.",
+    who: "Industria, energía, logística y servicios. Incluye 5 sucursales y 3 usuarios de HSE, más un setup inicial único. Operarios sin límite.",
     inc: [
       "Todos los módulos: inspecciones, desvíos, permisos, EPP, capacitaciones, mediciones",
       "Desvíos con fotos y línea de tiempo hasta el cierre",
@@ -407,14 +407,14 @@ export const TIERS = [
     from: "Propuesta",
     price: "A medida",
     unit: "",
-    who: "Empresas grandes y holdings: miles de equipos, varios establecimientos, requisitos corporativos.",
+    who: "Empresas grandes y holdings: muchas sucursales, equipos de HSE más grandes, requisitos corporativos.",
     inc: ["SSO e integraciones (SAP, Active Directory)", "White-label con tu marca", "SLA 24/7 y account manager"],
     cta: { kind: "whatsapp", label: "Coordina una reunión", message: "Hola, quiero coordinar una reunión por la línea Enterprise de SHIPSAFE" },
     hi: false,
   },
 ] as const;
 
-export const PRICE_NOTES = ["Mensual, sin permanencia", "Pagando por año, entre 15 % y 20 % de descuento", "Precio de lista en ARS; el equivalente en USD es orientativo"];
+export const PRICE_NOTES = ["Los operarios no se cobran: entran con su documento, sin usuario ni mail", "Mensual, sin permanencia", "Pagando por año, entre 15 % y 20 % de descuento", "Precio de lista en ARS; el equivalente en USD es orientativo"];
 
 export const HOME_FAQS = [
   { q: "¿Hay que instalar algo en los celulares?", a: "No. Funciona desde el navegador: el operario escanea el QR y entra directo. No hay app que descargar ni cuentas que crear en cada teléfono." },

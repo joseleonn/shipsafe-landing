@@ -39,7 +39,7 @@ const ARTICLE_FAQS = [
   {
     question: "¿Cuánto cuesta un software de seguridad e higiene en Argentina?",
     answer:
-      "Varias opciones trabajan a presupuesto. Entre las que publican precios están Genesis Broker (desde $37.500 por mes por usuario, más impuestos) y SHIPSAFE: desde $90.000 por mes para consultores con hasta 3 empresas-cliente y desde $400.000 por mes para empresas, según cantidad de equipos a controlar y usuarios activos. Como referencia general, el precio se define por esas dos variables más la cantidad de establecimientos.",
+      "Varias opciones trabajan a presupuesto. Entre las que publican precios están Genesis Broker (desde $37.500 por mes por usuario, más impuestos) y SHIPSAFE: desde $90.000 por mes para consultores con hasta 3 empresas-cliente y desde $400.000 por mes para empresas, según cantidad de sucursales y de usuarios de HSE; los operarios no se cobran.",
   },
   {
     question: "¿Un software reemplaza al técnico de seguridad e higiene?",
@@ -217,8 +217,8 @@ export default function Page() {
       </p>
       <p>
         Publica precios: desde $90.000 por mes la línea para
-        consultores y desde $400.000 la línea para empresas, según equipos a
-        controlar y usuarios activos. Ver{" "}
+        consultores y desde $400.000 la línea para empresas, según cantidad
+        de sucursales y de usuarios de HSE, sin cobrar por operario. Ver{" "}
         <Link href="/precios">precios y planes</Link>.
       </p>
       <p>

@@ -11,7 +11,7 @@ export default function PricingSection({
   id = "precios",
   title,
   label = "Precios",
-  lede = "Depende de cuántos establecimientos, cuántos equipos y cuánta gente lo va a usar. Estos son los valores de partida; la propuesta concreta la recibís el mismo día de la demo.",
+  lede = "Depende de dos cosas: cuántas sucursales tienes y cuántos supervisores o técnicos de HSE lo usan. Los operarios no se cobran. Estos son los valores de partida; la propuesta concreta la recibís el mismo día de la demo.",
 }: {
   num?: string | null;
   more?: boolean;
